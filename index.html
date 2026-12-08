@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apontamentos de Introdução ao Direito</title>
+<meta name="claude:search" content="Apontamentos interativos de Introdução ao Estudo do Direito, explicados do zero, para os pontos 1 a 10 da matriz: ordens normativas, Direito público e privado, princípios, ordem jurídica, fontes, interpretação e integração de lacunas, norma jurídica, existência, validade, eficácia, vigência e cessação da lei. Cada ponto tem o seu esquema: diagramas, linhas do tempo, artigos anotados, árvores e comparações. Mapa clicável, definições ao toque, artigos-chave, glossário e perguntas de desenvolvimento. Parece um código anotado com marcador amarelo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study: calm, clear, generous examples
+   IDEA a Código Civil annotated by a good student: red cover, ruled pages, margin notes, yellow highlighter, a different drawing for every idea
+   PICTURE the route map up top; inside, each point has its own figure: a spectrum, a Venn, a scale, a tree, an annotated article, letter-vs-spirit bars, rings, a stepper, a timeline
+   COLOUR white paper, ink, code-cover red #a4161a, highlighter #ffe14d, ink-blue for links and the "spirit"
+   TYPE Literata for titles, numerals and quoted law; Inter for text
+   LAYOUT red band with title and route map; sticky section row; reading column with ruled margin notes; tools at the end */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#17181c,#ecebe8);--soft:light-dark(#5b5d66,#a9a8a4);--line:light-dark(#dedcd6,#2e2e33);--red:light-dark(#a4161a,#e0585c);--redbg:light-dark(#a4161a,#5a1013);--redtint:light-dark(#fbecec,#2a1516);--hl:light-dark(#ffe14d,#8a7410);--hlsoft:light-dark(#fff6c2,#2e2a14);--panel:light-dark(#f5f4f1,#1b1b1f);--blue:light-dark(#1b4f9c,#8fb4f0);--bluetint:light-dark(#e9f0fa,#16202e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:Literata,Georgia,serif}
+a{color:var(--blue)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--redbg);color:#fff;padding:clamp(28px,4vw,56px) 0 clamp(24px,3vw,40px)}
+.hero h1{font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance;font-weight:700}
+.hero p{margin:0;max-width:62ch;color:#fbe9e9;font-size:17px}
+.hero .meta{margin-top:10px;font-size:14px;color:#f3cfcf}
+.mk{background:#ffe14d;color:#3a2f00;padding:0 4px}
+.route{margin-top:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid rgba(255,255,255,.5)}
+.zone{padding:14px 16px 16px 0;border-right:1px solid rgba(255,255,255,.2)}
+.zone+.zone{padding-left:16px}
+.zone:last-child{border-right:0}
+.zone h2{font-size:18px;margin:0 0 2px;color:#fff;line-height:1.2}
+.zone .q{font-size:14px;color:#f3cfcf;margin:0 0 12px}
+.stops{display:flex;flex-direction:column;gap:8px;position:relative}
+.stops::before{content:"";position:absolute;left:21px;top:20px;bottom:20px;width:3px;background:#ffe14d}
+.stop{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;position:relative;min-height:44px;padding:2px 8px 2px 0}
+.stop:hover,.stop:focus-visible{background:rgba(255,255,255,.12);outline:none}
+.dot{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;color:#a4161a;display:grid;place-items:center;font:700 17px Literata,serif;border:3px solid #ffe14d;position:relative;z-index:1}
+.stop.done .dot{background:#ffe14d;color:#3a2f00}
+.stop span.n{font-size:15px;line-height:1.3}
+.stop span.n small{display:block;color:#f3cfcf;font-size:13px}
+.tools{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.tools a{color:#fff;border:1px solid rgba(255,255,255,.45);padding:10px 16px;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.tools a:hover{background:rgba(255,255,255,.12)}
+.prog{margin-top:16px;font-size:14px;color:#f3cfcf;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{flex:1 1 180px;height:8px;background:rgba(255,255,255,.2);overflow:hidden;max-width:320px}
+.bar i{display:block;height:100%;width:0;background:#ffe14d;transition:width .4s}
+@media(max-width:900px){.route{grid-template-columns:repeat(2,minmax(0,1fr))}.zone:nth-child(2){border-right:0}.zone:nth-child(3){padding-left:0}.zone:nth-child(n+3){border-top:1px solid rgba(255,255,255,.2)}}
+@media(max-width:560px){.route{grid-template-columns:minmax(0,1fr)}.zone,.zone+.zone{padding-left:0;border-right:0}.zone+.zone{border-top:1px solid rgba(255,255,255,.2)}}
+</style>
+<header class="hero">
+ <div class="wrap">
+  <h1>Introdução ao Estudo do Direito, explicada do zero</h1>
+  <p>Apontamentos para os pontos 1 a 10 da matriz do teste. Seguem um percurso: primeiro percebes o que é o Direito, depois de onde vêm as regras, depois como se leem e, por fim, como uma lei nasce, vive e morre. Toca numa estação para ir lá.</p>
+  <p class="meta">Palavras <span class="mk">sublinhadas a amarelo</span> abrem uma definição. Os artigos citados são do Código Civil (CC), da Constituição (CRP) e da Lei n.º 74/98, que podes levar para o teste.</p>
+  <nav class="route" aria-label="Mapa da matéria">
+   <div class="zone">
+    <h2>A. O que é o Direito</h2><p class="q">Porque existem regras e quais são jurídicas?</p>
+    <div class="stops">
+     <a class="stop" href="#p1" data-s="p1"><span class="dot">1</span><span class="n">Introdução<small>Ordens, Direito e moral, fins</small></span></a>
+     <a class="stop" href="#p4" data-s="p4"><span class="dot">4</span><span class="n">A ordem jurídica<small>Características e segurança</small></span></a>
+     <a class="stop" href="#p2" data-s="p2"><span class="dot">2</span><span class="n">Público e privado<small>Critérios e ramos</small></span></a>
+    </div>
+   </div>
+   <div class="zone">
+    <h2>B. De onde vêm as regras</h2><p class="q">Quem cria o Direito e como é feita uma regra?</p>
+    <div class="stops">
+     <a class="stop" href="#p5" data-s="p5"><span class="dot">5</span><span class="n">Fontes do Direito<small>Lei, costume, hierarquia</small></span></a>
+     <a class="stop" href="#p7" data-s="p7"><span class="dot">7</span><span class="n">A norma jurídica<small>Estrutura e classificações</small></span></a>
+    </div>
+   </div>
+   <div class="zone">
+    <h2>C. Como se leem as regras</h2><p class="q">O que quer dizer a lei, e se não disser nada?</p>
+    <div class="stops">
+     <a class="stop" href="#p3" data-s="p3"><span class="dot">3</span><span class="n">Princípios e regras gerais<small>Arts. 1.º a 13.º CC</small></span></a>
+     <a class="stop" href="#p6" data-s="p6"><span class="dot">6</span><span class="n">Interpretação e lacunas<small>Arts. 9.º, 10.º e 11.º CC</small></span></a>
+    </div>
+   </div>
+   <div class="zone">
+    <h2>D. A vida de uma lei</h2><p class="q">Quando existe, quando vale e quando acaba?</p>
+    <div class="stops">
+     <a class="stop" href="#p8" data-s="p8"><span class="dot">8</span><span class="n">Existência, validade, eficácia<small>Arts. 119.º, 137.º CRP</small></span></a>
+     <a class="stop" href="#p9" data-s="p9"><span class="dot">9</span><span class="n">Publicação e vigência<small>Art. 5.º CC, Lei 74/98</small></span></a>
+     <a class="stop" href="#p10" data-s="p10"><span class="dot">10</span><span class="n">Cessação da vigência<small>Art. 7.º CC</small></span></a>
+    </div>
+   </div>
+  </nav>
+  <div class="tools">
+   <a href="#caso">Como resolver um caso prático</a><a href="#perguntas">Perguntas de desenvolvimento</a><a href="#artigos">Artigos-chave</a><a href="#glossario">Glossário</a>
+  </div>
+  <div class="prog"><span id="progTxt">0 de 10 pontos marcados como estudados</span><span class="bar"><i id="progBar"></i></span></div>
+ </div>
+</header>
+
+<style>
+.sec-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.sec-nav .scroll{display:flex;gap:2px;overflow-x:auto;padding:8px max(5vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:thin}
+.sec-nav a{flex:none;text-decoration:none;color:var(--soft);font-size:14px;padding:8px 12px;min-height:40px;display:inline-flex;align-items:center;white-space:nowrap;border-bottom:3px solid transparent}
+.sec-nav a:hover{color:var(--ink)}
+.sec-nav a.on{color:var(--red);border-bottom-color:var(--red);font-weight:600}
+@media(max-width:900px){.sec-nav{position:static}}
+</style>
+<nav class="sec-nav" aria-label="Secções"><div class="scroll" id="secNav">
+ <a href="#p1">1 Introdução</a><a href="#p4">4 Ordem jurídica</a><a href="#p2">2 Público e privado</a><a href="#p5">5 Fontes</a><a href="#p7">7 Norma</a><a href="#p3">3 Princípios</a><a href="#p6">6 Interpretação e lacunas</a><a href="#p8">8 Existência e validade</a><a href="#p9">9 Vigência</a><a href="#p10">10 Cessação</a><a href="#caso">Caso prático</a><a href="#perguntas">Perguntas</a><a href="#artigos">Artigos</a><a href="#glossario">Glossário</a>
+</div></nav>
+
+<style>
+main{padding:clamp(24px,4vw,48px) 0 40px}
+.part{font:700 clamp(20px,2.6vw,26px)/1.2 Literata,serif;color:var(--red);margin:64px 0 0;padding-bottom:8px;border-bottom:3px double var(--red)}
+.part:first-child{margin-top:0}
+section.pt{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:44px;padding:34px 0 48px;border-bottom:1px solid var(--line)}
+.head{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-items:end;margin-bottom:4px}
+.num{font:700 clamp(56px,8vw,84px)/.8 Literata,serif;color:var(--red)}
+.pt h2{font-size:clamp(26px,3.6vw,38px);line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.pt .tag{font-size:14px;color:var(--soft);margin:10px 0 20px}
+.pt h3{font-size:23px;line-height:1.2;margin:40px 0 12px}
+.pt h4{font:600 17px Inter,sans-serif;margin:22px 0 8px}
+.body p,.body li{max-width:70ch}
+.body ul,.body ol{padding-left:1.3em}
+.body li{margin:4px 0}
+.core{font:600 clamp(19px,2.2vw,22px)/1.42 Literata,serif;padding:2px 0 2px 18px;border-left:6px solid var(--hl);margin:0 0 6px;max-width:none}
+.note{margin:18px 0;padding:12px 0 12px 16px;border-left:3px solid var(--blue);font-size:16px}
+.note.trap{border-left-color:var(--red)}
+.note.ex{border-left-color:var(--soft)}
+.lbl{display:block;font:700 13px Inter,sans-serif;margin-bottom:2px;color:var(--blue)}
+.trap .lbl{color:var(--red)}.ex .lbl{color:var(--soft)}
+.t{background:linear-gradient(transparent 55%,var(--hl) 55%);cursor:pointer;border:0;padding:0 1px;font:inherit;color:inherit;text-align:inherit}
+.t:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.art{display:inline-block;font:600 14px Inter,sans-serif;color:var(--red);border:1px solid currentColor;padding:0 6px;white-space:nowrap;line-height:1.6}
+.tw{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;border-bottom:2px solid var(--ink);font-size:14px}
+aside.margin{font-size:15px;line-height:1.5}
+.mcard{position:sticky;top:76px;display:flex;flex-direction:column;gap:18px;border-left:1px solid var(--line);padding-left:20px}
+.mbox h4{font:700 13px Inter,sans-serif;margin:0 0 6px;color:var(--red)}
+.mbox ul{margin:0;padding-left:1.1em}
+.mbox li{margin:3px 0}
+.mbox a{text-decoration:none}
+.mbox a:hover{text-decoration:underline}
+.done-btn{width:100%;min-height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.done-btn[aria-pressed=true]{background:var(--hl);border-color:var(--hl);color:#3a2f00}
+@media(max-width:1000px){section.pt{grid-template-columns:minmax(0,1fr);gap:20px}.mcard{position:static;border-left:0;border-top:1px solid var(--line);padding:16px 0 0}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);flex:none;width:7.5em;font-weight:600;color:var(--soft)}}
+</style>
+<main class="wrap">
+
+<!-- ===================== PARTE A ===================== -->
+<p class="part">A. O que é o Direito</p>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:18px 0;border-top:2px solid var(--ink)}
+.split>div{padding:14px 18px 6px 0}
+.split>div+div{padding-left:18px;border-left:1px solid var(--line)}
+.split h4{font:700 24px Literata,serif;margin:0 0 2px}
+.split .sub{font-size:14px;color:var(--soft);margin:0 0 10px}
+.split dl{margin:0}.split dt{font-weight:700;margin-top:8px}.split dd{margin:0;font-size:15px}
+.spec{margin:18px 0 8px}
+.spec .track{height:14px;background:linear-gradient(90deg,var(--line),var(--red))}
+.spec .lbls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:10px}
+.spec .lbls div{font-size:15px;line-height:1.4;border-top:3px solid var(--ink);padding-top:6px}
+.spec .lbls div:last-child{border-top-color:var(--red)}
+.spec .lbls b{display:block;font:700 17px Literata,serif}
+.spec .lbls i{display:block;font-style:normal;color:var(--soft);font-size:14px}
+.spec .ends{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:4px}
+.venn{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:center;margin:18px 0}
+.venn svg{width:200px;height:200px}
+.fins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:18px 0}
+.fins div{font-size:15px;line-height:1.5}
+.fins b.n{display:block;font:700 44px/1 Literata,serif;color:var(--hl);-webkit-text-stroke:1px var(--ink)}
+.fins h4{margin:6px 0 4px;font:700 19px Literata,serif}
+.scale{display:grid;grid-template-columns:minmax(0,1fr) 140px minmax(0,1fr);gap:14px;align-items:center;margin:18px 0;background:var(--panel);padding:16px}
+.scale svg{width:140px;height:96px}
+.scale .side{font-size:15px}
+.scale .side b{display:block;font:700 18px Literata,serif}
+.scale .side:last-child{text-align:right}
+@media(max-width:600px){.split{grid-template-columns:minmax(0,1fr)}.split>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.spec .lbls{grid-template-columns:repeat(2,minmax(0,1fr))}.venn{grid-template-columns:minmax(0,1fr)}.venn svg{justify-self:center}.fins{grid-template-columns:minmax(0,1fr);gap:14px}.scale{grid-template-columns:minmax(0,1fr)}.scale svg{justify-self:center}.scale .side:last-child{text-align:left}}
+</style>
+<section class="pt" id="p1">
+<div class="body">
+<div class="head"><span class="num">1</span><h2>Introdução: porque é que existe Direito</h2></div>
+<p class="tag">Ponto 1 da matriz. Começa por aqui: é a base de tudo o resto.</p>
+<p class="core">O Direito é um dos conjuntos de regras que organizam a vida em sociedade. Distingue-se dos outros (moral, religião, boas maneiras) porque pode ser imposto pela força organizada do Estado.</p>
+
+<h3>Ordens: as várias "arrumações" do mundo</h3>
+<p>Em Direito chama-se <b>ordem</b> a um conjunto organizado de elementos que funcionam em conjunto. Há ordens que <b>descrevem</b> o que acontece e ordens que <b>mandam</b> o que deve acontecer.</p>
+<div class="split">
+ <div><h4>Ser</h4><p class="sub">Descrevem o que acontece</p>
+  <dl><dt>Natural</dt><dd>Causa e efeito; não pode ser violada. <i>A água ferve a 100 °C.</i></dd>
+  <dt>Técnica</dt><dd>"Se queres X, faz Y." <i>Uma receita de bolo.</i></dd>
+  <dt>Fáctica</dt><dd>Como as pessoas tendem a agir. <i>Um estudo sobre criminalidade juvenil.</i></dd></dl></div>
+ <div><h4 style="color:var(--red)">Dever-ser</h4><p class="sub">Mandam o que deve acontecer</p>
+  <dl><dt><button class="t" data-k="ordemnormativa">Normativa</button></dt><dd>Diz como as pessoas <b>devem</b> agir. Pode ser violada, e a regra continua a existir. <i>"Não roubarás."</i></dd>
+  <dt>Os seus 5 traços</dt><dd>Regula relações entre pessoas, é dever-ser, é imperativa, é violável e existe antes do comportamento que regula.</dd></dl></div>
+</div>
+<p>Uma lei da física não pode ser desobedecida; uma norma jurídica pode. É por isso que o Direito precisa de sanções.</p>
+
+<h3>As quatro ordens normativas</h3>
+<p>Todas dizem o que se deve fazer. Muda a força da consequência para quem não cumpre:</p>
+<div class="spec" aria-label="Das sanções mais leves às mais fortes">
+ <div class="track"></div>
+ <div class="ends"><span>sanção difusa</span><span>sanção organizada pelo Estado</span></div>
+ <div class="lbls">
+  <div><b>Trato social</b>Cortesia, etiqueta<i>Reprovação do grupo</i></div>
+  <div><b>Religiosa</b>Crente e divindade<i>Sanção religiosa</i></div>
+  <div><b>Moral</b>A consciência<i>Remorso, culpa</i></div>
+  <div><b style="color:var(--red)">Jurídica</b>A convivência essencial<i>Força do Estado</i></div>
+ </div>
+</div>
+
+<h3>Direito e moral: são a mesma coisa?</h3>
+<div class="venn">
+ <svg viewBox="0 0 200 200" role="img" aria-label="Círculo do Direito dentro do círculo da moral">
+  <circle cx="100" cy="100" r="92" fill="var(--hlsoft)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="118" cy="118" r="52" fill="var(--redtint)" stroke="var(--red)" stroke-width="3"/>
+  <text x="58" y="66" font-family="Literata,serif" font-size="17" font-weight="700" fill="var(--ink)">Moral</text>
+  <text x="90" y="124" font-family="Literata,serif" font-size="16" font-weight="700" fill="var(--red)">Direito</text>
+ </svg>
+ <p style="margin:0">Não, mas tocam-se muito. Matar é proibido pelas duas; mentir a um amigo é imoral, mas em regra não é ilegal. A teoria do <b>mínimo ético</b> desenha o Direito como um círculo dentro da moral, como no esquema. É uma das cinco formas de os distinguir, e <b>nenhuma é perfeita</b>: num teste, diz o critério e a crítica.</p>
+</div>
+<div class="tw"><table class="stack">
+<thead><tr><th>Critério</th><th>Moral</th><th>Direito</th><th>Crítica</th></tr></thead>
+<tbody>
+<tr><td data-l="Critério"><b>Teleológico</b> (o fim)</td><td data-l="Moral">Aperfeiçoamento pessoal</td><td data-l="Direito">Paz social, justiça</td><td data-l="Crítica">O Direito também tem valores morais</td></tr>
+<tr><td data-l="Critério"><b>Do objeto</b></td><td data-l="Moral">O interior (intenções)</td><td data-l="Direito">O exterior (atos)</td><td data-l="Crítica">O Direito valoriza a intenção: dolo, culpa</td></tr>
+<tr><td data-l="Critério"><b>Da imperatividade</b></td><td data-l="Moral">Unilateral: dever sem direito correspondente</td><td data-l="Direito">Bilateral: ao dever de um corresponde o direito de outro</td><td data-l="Crítica">Há obrigações que não se podem exigir em tribunal (obrigações naturais, art. 402.º CC)</td></tr>
+<tr><td data-l="Critério"><b>Da autonomia</b></td><td data-l="Moral">Autónoma: vem da consciência</td><td data-l="Direito">Heterónomo: imposto de fora</td><td data-l="Crítica">A moral também é moldada pela sociedade</td></tr>
+<tr><td data-l="Critério"><b>Do mínimo ético</b></td><td data-l="Moral">Círculo grande</td><td data-l="Direito">Círculo pequeno, dentro</td><td data-l="Crítica">Há normas moralmente neutras (trânsito)</td></tr>
+</tbody></table></div>
+
+<h3>Para que serve o Direito</h3>
+<div class="fins">
+ <div><b class="n">1</b><h4>Justiça</h4>Dar a cada um o que lhe é devido: <b>comutativa</b> (equilíbrio entre partes), <b>distributiva</b> (repartir bens e encargos) e <b>geral</b> (deveres perante a comunidade).</div>
+ <div><b class="n">2</b><h4><button class="t" data-k="seguranca">Segurança jurídica</button></h4>Saber com o que se conta: regras estáveis, conhecidas e previsíveis.</div>
+ <div><b class="n">3</b><h4>Bem-estar</h4>Económico, social e cultural: salário mínimo, pensões, escola pública.</div>
+</div>
+<div class="scale" aria-label="Justiça e segurança em tensão">
+ <div class="side"><b>Justiça</b>O credor nunca recebeu; o antigo dono perdeu o bem.</div>
+ <svg viewBox="0 0 140 96" aria-hidden="true"><line x1="70" y1="10" x2="70" y2="88" stroke="var(--ink)" stroke-width="3"/><line x1="18" y1="22" x2="122" y2="34" stroke="var(--ink)" stroke-width="3"/><path d="M4 50 L32 50 L18 22 Z M108 62 L136 62 L122 34 Z" fill="none" stroke="var(--ink)" stroke-width="2"/><rect x="2" y="50" width="32" height="6" fill="var(--hl)"/><rect x="106" y="62" width="32" height="6" fill="var(--red)"/><rect x="50" y="86" width="40" height="6" fill="var(--ink)"/></svg>
+ <div class="side"><b>Segurança</b>A prescrição e a usucapião fecham situações antigas.</div>
+</div>
+<p>Pela <b>prescrição</b>, uma dívida antiga deixa de poder ser exigida em tribunal. Pela <b>usucapião</b>, quem possui um bem durante muitos anos, nas condições da lei, torna-se dono. Nos dois casos a balança pende para a segurança: as situações não podem ficar eternamente em aberto.</p>
+
+<h3>Direito objetivo e direito subjetivo</h3>
+<p>A mesma palavra, dois sentidos. <b>Objetivo</b> é a regra: <i>"o Direito português proíbe o furto"</i>. <b>Subjetivo</b> é o poder que a regra dá a alguém: <i>"tenho direito ao meu salário"</i>.</p>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>Ser ≠ dever-ser</li><li>4 ordens normativas; só a jurídica tem sanção do Estado</li><li>5 critérios Direito/moral, todos com crítica</li><li>Fins: justiça, segurança, bem-estar</li></ul></div>
+<div class="mbox"><h4>Para Criminologia</h4><p style="margin:0">A ordem fáctica (o que acontece) é o terreno da Criminologia; a ordem jurídica (o que deve ser) é o do Direito Penal. A Criminologia estuda o crime como facto; o Direito define o que é crime.</p></div>
+<div class="mbox"><h4>Liga-se a</h4><ul><li><a href="#p4">Características da ordem jurídica</a></li><li><a href="#p7">Previsão e estatuição</a></li></ul></div>
+<button class="done-btn" data-done="p1" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<style>
+.hang{list-style:none;padding:0!important;margin:16px 0;counter-reset:h}
+.hang li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);counter-increment:h;max-width:none!important}
+.hang li::before{content:counter(h,decimal-leading-zero);font:700 30px/1 Literata,serif;color:var(--line);-webkit-text-stroke:1px var(--soft)}
+.hang li.key::before{color:var(--red);-webkit-text-stroke:0}
+.hang b.h{display:block;font:700 19px Literata,serif}
+.hang i{color:var(--soft);font-style:normal;font-size:15px}
+.pull{font:600 clamp(20px,2.4vw,24px)/1.35 Literata,serif;margin:22px 0;padding:16px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center}
+.pull span{font:400 15px/1.45 Inter,sans-serif;display:block;margin-top:4px}
+.pull i{font-style:normal;color:var(--red);font-size:30px}
+.chips{display:flex;flex-wrap:wrap;gap:0;margin:14px 0;border:2px solid var(--ink)}
+.chips div{flex:1 1 150px;padding:10px 12px;font-size:15px;line-height:1.4;border-right:1px solid var(--line)}
+.chips div:last-child{border-right:0}
+.chips b{display:block}
+@media(max-width:600px){.pull{grid-template-columns:minmax(0,1fr)}.pull i{display:none}.chips div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="pt" id="p4">
+<div class="body">
+<div class="head"><span class="num">4</span><h2>A ordem jurídica</h2></div>
+<p class="tag">Ponto 4 da matriz. Antes, convém ter lido o <a href="#p1">ponto 1</a>.</p>
+<p class="core">A ordem jurídica é o conjunto das normas jurídicas de uma sociedade. Tem características que a distinguem das outras ordens, e a mais típica é a coercibilidade.</p>
+
+<h3>As características do Direito</h3>
+<ol class="hang">
+<li><div><b class="h">Necessidade</b>Não há sociedade organizada sem Direito. <i>Sem regras de propriedade, cada um tirava o que quisesse.</i></div></li>
+<li><div><b class="h">Imperatividade</b>As normas mandam, não aconselham. <i>"Deve", "é proibido".</i></div></li>
+<li class="key"><div><b class="h"><button class="t" data-k="coercibilidade">Coercibilidade</button></b>A <b>possibilidade</b> de impor o cumprimento pela força legítima do Estado. <i>Penhora de bens de quem não paga.</i></div></li>
+<li><div><b class="h">Exterioridade</b>Regula comportamentos, não pensamentos. <i>Pensar em roubar não é crime.</i></div></li>
+<li><div><b class="h">Estatalidade</b>O Estado tem papel central na criação e aplicação. <i>Tribunais, Assembleia, Governo.</i></div></li>
+</ol>
+<div class="pull"><div>Coercibilidade<span>A <b>possibilidade</b> de usar a força. Uma norma que todos cumprem continua a ser coercível.</span></div><i>≠</i><div>Coação<span>O <b>uso efetivo</b> da força, quando alguém não cumpre.</span></div></div>
+
+<h3>Sanções: o que acontece a quem viola o Direito</h3>
+<div class="chips">
+ <div><b>Compulsórias</b>Forçam o cumprimento (multa diária)</div>
+ <div><b>Reconstitutivas</b>Repõem a situação (devolver o bem)</div>
+ <div><b>Compensatórias</b>Indemnizam o que não se repõe</div>
+ <div><b>Punitivas</b>Castigam (pena, coima)</div>
+ <div><b>Preventivas</b>Evitam repetição (medidas de segurança)</div>
+</div>
+
+<h3>Segurança jurídica e Estado de Direito</h3>
+<p>A <b>segurança jurídica</b> é a confiança de que as regras são estáveis, conhecidas e previsíveis: se assino um contrato hoje, sei que amanhã não aparece uma regra a dizer que nunca foi válido. Reaparece na <a href="#p9">publicação das leis</a> e na <a href="#p10">não repristinação</a>.</p>
+<p>Num <b>Estado de Direito</b> o próprio Estado está sujeito ao Direito: respeita a Constituição e os direitos fundamentais, e os tribunais podem controlá-lo. Portugal é um Estado de Direito democrático (<span class="art">art. 2.º CRP</span>).</p>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>Necessidade, imperatividade, coercibilidade, exterioridade, estatalidade</li><li>Coercibilidade = possibilidade, não uso</li><li>Segurança = estabilidade, certeza, previsibilidade</li></ul></div>
+<div class="mbox"><h4>Liga-se a</h4><ul><li><a href="#p7">Características da norma</a></li><li><a href="#p9">Publicação e vigência</a></li></ul></div>
+<button class="done-btn" data-done="p4" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<style>
+.matrix td.c,.matrix th.c{text-align:center;width:22%}
+.yes{display:inline-block;background:var(--red);color:#fff;font:700 13px Inter,sans-serif;padding:2px 8px}
+.no{display:inline-block;border:1px solid var(--soft);color:var(--soft);font:600 13px Inter,sans-serif;padding:1px 8px}
+.verdicts{margin:16px 0;border-top:2px solid var(--ink)}
+.verdicts div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.stamp{font:700 13px Inter,sans-serif;padding:4px 10px;border:2px solid currentColor;transform:rotate(-3deg);white-space:nowrap}
+.stamp.pub{color:var(--red)}.stamp.pri{color:var(--blue)}
+.tree{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:0;margin:18px 0;position:relative;padding-top:46px}
+.tree::before{content:"Direito";position:absolute;top:0;left:50%;transform:translateX(-50%);font:700 18px Literata,serif;background:var(--ink);color:var(--bg);padding:4px 16px}
+.tree::after{content:"";position:absolute;top:34px;left:16.6%;right:16.6%;height:12px;border:2px solid var(--ink);border-bottom:0}
+.tree>div{padding:12px 14px;font-size:15px;line-height:1.5;border-top:4px solid var(--ink)}
+.tree>div:nth-child(1){border-top-color:var(--red)}.tree>div:nth-child(2){border-top-color:var(--blue)}.tree>div:nth-child(3){border-top-color:var(--hl)}
+.tree h4{margin:0 0 4px;font:700 18px Literata,serif}
+@media(max-width:600px){.tree{grid-template-columns:minmax(0,1fr)}.tree::after{display:none}}
+</style>
+<section class="pt" id="p2">
+<div class="body">
+<div class="head"><span class="num">2</span><h2>Direito público e Direito privado</h2></div>
+<p class="tag">Ponto 2 da matriz. Usa as noções do <a href="#p4">ponto 4</a>.</p>
+<p class="core">O Direito divide-se em duas grandes famílias. O Direito público regula o Estado quando atua com autoridade; o Direito privado regula as relações entre particulares em pé de igualdade.</p>
+
+<h3>Os três critérios de distinção</h3>
+<div class="tw"><table class="matrix">
+<thead><tr><th>Critério e pergunta</th><th class="c">É público se…</th><th class="c">É privado se…</th><th>Onde falha</th></tr></thead>
+<tbody>
+<tr><td><b>Interesse</b><br><span style="color:var(--soft);font-size:14px">Que interesse se protege?</span></td><td class="c">o da comunidade</td><td class="c">o dos particulares</td><td>Os dois ramos protegem os dois tipos de interesse</td></tr>
+<tr><td><b>Qualidade dos sujeitos</b><br><span style="color:var(--soft);font-size:14px">Quem está na relação?</span></td><td class="c">há entidade pública</td><td class="c">só particulares</td><td>O Estado às vezes age como particular</td></tr>
+<tr><td><b>Posição dos sujeitos</b> <span class="yes">o mais aceite</span><br><span style="color:var(--soft);font-size:14px">Estão em igualdade?</span></td><td class="c">um manda (<i>ius imperii</i>)</td><td class="c">igualdade</td><td>Também não resolve tudo</td></tr>
+</tbody></table></div>
+<p>Aplica os critérios a estes casos:</p>
+<div class="verdicts">
+ <div><span>Compras um telemóvel numa loja.</span><span class="stamp pri">PRIVADO</span></div>
+ <div><span>A Câmara aplica-te uma coima.</span><span class="stamp pub">PÚBLICO</span></div>
+ <div><span>O Estado arrenda um armazém a um particular como qualquer inquilino, sem usar poderes de autoridade.</span><span class="stamp pri">PRIVADO</span></div>
+ <div><span>O tribunal condena alguém por furto.</span><span class="stamp pub">PÚBLICO</span></div>
+</div>
+<div class="note"><span class="lbl">Porque é que nenhum critério chega sozinho?</span>A realidade é mista. A doutrina (por exemplo Freitas do Amaral) combina-os: é público o Direito que prossegue o interesse coletivo <b>através</b> de poderes de autoridade. No teste, apresenta os três e diz que o da posição dos sujeitos é o mais usado.</div>
+
+<h3>A árvore dos ramos</h3>
+<div class="tree">
+ <div><h4>Público</h4>Constitucional, Administrativo, <b>Penal</b>, Processual, Fiscal, Financeiro, do Ambiente, do Urbanismo, Internacional Público</div>
+ <div><h4>Privado</h4>Civil (obrigações, reais, família, sucessões, personalidade), Comercial, do Trabalho (na maioria das classificações)</div>
+ <div><h4>Mistos</h4>Internacional Privado, da Segurança Social, Bancário, Agrário</div>
+</div>
+
+<h3>Duas lógicas diferentes</h3>
+<div class="split">
+ <div><h4>Privado</h4><p class="sub">Autonomia privada</p><p style="margin:0">Pode fazer-se tudo o que a lei não proíbe. <i>Pintas a casa de verde sem pedir licença à lei.</i></p></div>
+ <div><h4 style="color:var(--red)">Público</h4><p class="sub">Princípio da legalidade</p><p style="margin:0">A Administração só pode fazer o que a lei permite. <i>Uma Câmara não pode cobrar uma taxa que nenhuma lei preveja.</i></p></div>
+</div>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>3 critérios: interesse, qualidade, posição</li><li>Nenhum basta sozinho</li><li>Penal = público</li><li>Privado: tudo o que não é proibido. Público: só o permitido</li></ul></div>
+<div class="mbox"><h4>Para Criminologia</h4><p style="margin:0">O Direito Penal é Direito público: o Estado define crimes e aplica penas com autoridade. Por isso vale a legalidade penal (<span class="art">art. 29.º CRP</span>): não há crime nem pena sem lei anterior.</p></div>
+<div class="mbox"><h4>Liga-se a</h4><ul><li><a href="#p3">Princípios do Direito privado</a></li><li><a href="#p6-limites">Proibição de analogia penal</a></li></ul></div>
+<button class="done-btn" data-done="p2" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<!-- ===================== PARTE B ===================== -->
+<p class="part">B. De onde vêm as regras</p>
+
+<style>
+.index{margin:16px 0;border-top:2px solid var(--ink)}
+.index>div{display:grid;grid-template-columns:150px minmax(0,1fr) 170px;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.index dt,.index .term{font:700 19px Literata,serif}
+.index .st{font-size:13px;font-weight:600;padding:3px 8px;justify-self:start;line-height:1.35}
+.st.y{background:var(--red);color:#fff}.st.m{background:var(--hl);color:#3a2f00}.st.n{border:1px solid var(--soft);color:var(--soft)}
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0;font:700 20px Literata,serif}
+.formula span{padding:8px 14px;border:2px solid var(--ink)}
+.formula span.r{background:var(--ink);color:var(--bg)}
+.formula i{font-style:normal;color:var(--red)}
+.stairs{margin:18px 0;display:flex;flex-direction:column;gap:3px}
+.stairs div{display:flex;gap:14px;align-items:baseline;padding:10px 14px;font-size:15px;line-height:1.35;background:var(--red);color:#fff}
+.stairs div b{font:700 18px Literata,serif;flex:none}
+.stairs div:nth-child(1){margin-right:40%}
+.stairs div:nth-child(2){margin-right:30%;background:color-mix(in srgb,var(--red) 80%,var(--bg))}
+.stairs div:nth-child(3){margin-right:20%;background:color-mix(in srgb,var(--red) 60%,var(--bg))}
+.stairs div:nth-child(4){margin-right:10%;background:color-mix(in srgb,var(--red) 38%,var(--bg));color:var(--ink)}
+.stairs div:nth-child(5){background:color-mix(in srgb,var(--red) 18%,var(--bg));color:var(--ink)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:16px 0;border-top:2px solid var(--ink)}
+.trio div{padding:12px 14px 4px 0;font-size:15px}
+.trio div+div{padding-left:14px;border-left:1px solid var(--line)}
+.trio b{display:block;font:700 18px Literata,serif;margin-bottom:2px}
+@media(max-width:700px){.index>div{grid-template-columns:minmax(0,1fr);gap:4px}.stairs div{margin-right:0!important}.trio{grid-template-columns:minmax(0,1fr)}.trio div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="pt" id="p5">
+<div class="body">
+<div class="head"><span class="num">5</span><h2>As fontes do Direito</h2></div>
+<p class="tag">Ponto 5 da matriz. Responde à pergunta: de onde vêm as normas?</p>
+<p class="core">Fontes do Direito são os modos de criar ou de revelar normas jurídicas. Em Portugal, a fonte principal é a lei, e as fontes estão organizadas numa hierarquia.</p>
+
+<h3>As fontes, uma a uma</h3>
+<div class="index">
+ <div><span class="term">Lei</span><span>Norma criada por um órgão com competência, segundo um procedimento.</span><span class="st y">Fonte imediata (art. 1.º CC)</span></div>
+ <div><span class="term"><button class="t" data-k="costume">Costume</button></span><span>Prática repetida com convicção de que é obrigatória. O CC não o refere; o costume internacional vale pelo art. 8.º, n.º 1 CRP.</span><span class="st m">Discutido</span></div>
+ <div><span class="term"><button class="t" data-k="usos">Usos</button></span><span>Prática repetida sem convicção de obrigatoriedade.</span><span class="st m">Mediata: só se a lei mandar (art. 3.º CC)</span></div>
+ <div><span class="term">Jurisprudência</span><span>Decisões dos tribunais. Exceção: força obrigatória geral (art. 282.º CRP).</span><span class="st n">Em regra não cria Direito</span></div>
+ <div><span class="term">Doutrina</span><span>Opinião e estudos dos juristas.</span><span class="st n">Não vincula</span></div>
+ <div><span class="term">Equidade</span><span>Decidir segundo a justiça do caso concreto.</span><span class="st n">Não é fonte (art. 4.º CC)</span></div>
+</div>
+<div class="formula" aria-label="Costume é corpus mais animus"><span>corpus<br><small style="font:400 13px Inter">prática repetida</small></span><i>+</i><span>animus<br><small style="font:400 13px Inter">convicção de obrigatoriedade</small></span><i>=</i><span class="r">costume</span></div>
+<p>Um <b>uso</b> só tem o primeiro elemento. O costume pode ser <i>secundum legem</i> (coincide com a lei), <i>praeter legem</i> (regula o que a lei não regula) ou <i>contra legem</i> (contraria a lei). Em Portugal, um costume contra a lei não a revoga. Os antigos <b>assentos</b> (art. 2.º CC) já não existem: o artigo foi revogado.</p>
+
+<h3>Classificações das fontes</h3>
+<div class="trio">
+ <div><b>Imediatas e mediatas</b>As imediatas criam Direito por força própria (a lei); as mediatas só valem porque a lei lhes dá valor (os usos).</div>
+ <div><b>Voluntárias e não voluntárias</b>Nascem de uma vontade de criar normas (a lei) ou espontaneamente (o costume).</div>
+ <div><b>Formadoras e reveladoras</b>Criam normas, ou ajudam a conhecê-las (doutrina, jurisprudência).</div>
+</div>
+
+<h3>Os dois sentidos da palavra "lei"</h3>
+<p><b><button class="t" data-k="leimaterial">Sentido material</button>:</b> qualquer ato com normas gerais e abstratas, venha de onde vier; uma portaria pode ser lei em sentido material. <b><button class="t" data-k="leiformal">Sentido formal</button>:</b> o ato com forma de lei, aprovado pela Assembleia da República.</p>
+
+<h3>A hierarquia: quem manda em quem</h3>
+<p>As normas estão em degraus. Uma norma de baixo nunca pode contrariar uma de cima.</p>
+<div class="stairs" aria-label="Hierarquia das fontes">
+ <div><b>1</b>Constituição (CRP)</div>
+ <div><b>2</b>Direito Internacional e da UE (art. 8.º CRP)</div>
+ <div><b>3</b>Atos legislativos: lei da AR, decreto-lei, decreto legislativo regional</div>
+ <div><b>4</b>Regulamentos: decreto regulamentar, portaria, despacho, regulamentos regionais e municipais</div>
+ <div><b>5</b>Usos, quando a lei os admita (art. 3.º CC)</div>
+</div>
+<ul>
+<li><b>Lei e decreto-lei têm igual valor</b> (art. 112.º, n.º 2 CRP). Mas há matérias só da Assembleia: <b>reserva absoluta</b> (art. 164.º) e, salvo autorização ao Governo, <b>reserva relativa</b> (art. 165.º), onde estão os crimes e as penas.</li>
+<li><b>Um regulamento não pode interpretar, alterar ou revogar uma lei</b> (art. 112.º, n.º 5 CRP) e tem de indicar a lei que regulamenta (n.º 7).</li>
+<li><b>Direito da UE:</b> os regulamentos europeus aplicam-se diretamente; as diretivas têm de ser transpostas por lei ou decreto-lei (art. 112.º, n.º 8 CRP).</li>
+</ul>
+
+<h3>Quando duas normas chocam</h3>
+<div class="trio">
+ <div><b>Hierárquico</b>Compara o <b>nível</b>: a superior prevalece.</div>
+ <div><b>Especialidade</b>Compara o <b>âmbito</b>: a especial prevalece sobre a geral (art. 7.º, n.º 3 CC).</div>
+ <div><b>Cronológico</b>Compara a <b>data</b>: a posterior prevalece sobre a anterior do mesmo nível.</div>
+</div>
+<p>Se nenhum resolver (duas normas contraditórias no mesmo diploma), vê a <a href="#p6-resultados">interpretação ab-rogante</a>.</p>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>Lei = fonte principal</li><li>Costume = <i>corpus</i> + <i>animus</i>; uso só <i>corpus</i></li><li>Doutrina e jurisprudência não vinculam</li><li>Regulamento nunca contraria lei</li></ul></div>
+<div class="mbox"><h4>Artigos</h4><p style="margin:0;line-height:2.1"><span class="art">1.º CC</span> <span class="art">3.º CC</span> <span class="art">4.º CC</span> <span class="art">8.º CRP</span> <span class="art">112.º CRP</span> <span class="art">164.º e 165.º CRP</span></p></div>
+<div class="mbox"><h4>Liga-se a</h4><ul><li><a href="#p8">Validade dos atos</a></li><li><a href="#p10">Revogação</a></li></ul></div>
+<button class="done-btn" data-done="p5" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<style>
+.codex{margin:18px 0;background:var(--panel);border-left:6px solid var(--red);padding:18px 20px}
+.codex .ah{font:700 14px Inter,sans-serif;color:var(--red);margin-bottom:6px}
+.codex blockquote{margin:0;font:400 clamp(18px,2vw,21px)/1.6 Literata,serif}
+.codex .pv{background:var(--hl);color:#2a2300;padding:1px 2px}
+.codex .es{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:4px}
+.codex .legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px;font-size:14px}
+.codex .legend span::before{content:"";display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:middle}
+.codex .legend .a::before{background:var(--hl)}.codex .legend .b::before{border-bottom:3px solid var(--red);height:6px}
+.qa{margin:16px 0;border-top:2px solid var(--ink)}
+.qa div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.qa b.q{font:700 19px Literata,serif}
+.qa em{display:block;font-style:normal;color:var(--red);font-weight:600;font-size:14px}
+@media(max-width:600px){.qa div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="pt" id="p7">
+<div class="body">
+<div class="head"><span class="num">7</span><h2>A norma jurídica</h2></div>
+<p class="tag">Ponto 7 da matriz. É o "tijolo" do Direito. Classificar bem a norma é meio caminho para a interpretar bem.</p>
+<p class="core">Uma norma jurídica é uma regra geral e abstrata que liga uma situação (a previsão) a uma consequência jurídica (a estatuição).</p>
+
+<h3>A estrutura: lê um artigo verdadeiro</h3>
+<div class="codex">
+ <div class="ah">Código Civil, art. 483.º, n.º 1</div>
+ <blockquote><span class="pv">Aquele que, com dolo ou mera culpa, violar ilicitamente o direito de outrem ou qualquer disposição legal destinada a proteger interesses alheios</span> <span class="es">fica obrigado a indemnizar o lesado pelos danos resultantes da violação.</span></blockquote>
+ <div class="legend"><span class="a"><b>Previsão</b>: a situação de facto ("se…")</span><span class="b"><b>Estatuição</b>: a consequência jurídica ("então…")</span></div>
+</div>
+<div class="note trap"><span class="lbl">Armadilha</span>A estatuição <b>não é sempre uma sanção</b>. "A personalidade cessa com a morte" (art. 68.º CC) tem estatuição e não pune ninguém. A estatuição é a consequência jurídica, seja ela qual for.</div>
+
+<h3>As características, em perguntas</h3>
+<div class="qa">
+ <div><b class="q"><button class="t" data-k="generalidade">Generalidade</button></b><span><em>Responde a: quem?</em>Uma categoria indeterminada de pessoas ("quem…", "o condutor que…"), nunca alguém pelo nome.</span></div>
+ <div><b class="q"><button class="t" data-k="abstracao">Abstração</button></b><span><em>Responde a: que situações?</em>Um número indeterminado de casos, não um caso único.</span></div>
+ <div><b class="q">Hipoteticidade</b><span><em>Responde a: quando?</em>Os efeitos só se produzem se a situação prevista acontecer.</span></div>
+</div>
+<p>"O João paga 500 € ao Pedro" não é geral nem abstrata: é uma ordem concreta, não uma norma. A imperatividade e a coercibilidade estão no <a href="#p4">ponto 4</a>.</p>
+
+<h3>As classificações que mais saem</h3>
+<div class="tw"><table class="stack">
+<thead><tr><th>Critério</th><th>Tipos</th><th>Quer dizer</th></tr></thead>
+<tbody>
+<tr><td data-l="Critério"><b>O que mandam</b></td><td data-l="Tipos">Preceptivas, proibitivas, permissivas</td><td data-l="Quer dizer">Impõem ("deve"), proíbem ("não pode"), permitem ("pode")</td></tr>
+<tr><td data-l="Critério"><b>Se as partes as podem afastar</b></td><td data-l="Tipos">Imperativas e dispositivas</td><td data-l="Quer dizer">As imperativas aplicam-se sempre. Dispositivas: <b>supletivas</b> (valem se as partes nada disserem, como o regime de bens sem convenção) e <b>interpretativas</b> (esclarecem a vontade das partes)</td></tr>
+<tr style="background:var(--redtint)"><td data-l="Critério"><b>Âmbito</b></td><td data-l="Tipos"><button class="t" data-k="geral">Gerais</button>, <button class="t" data-k="especial">especiais</button>, <button class="t" data-k="excecional">excecionais</button></td><td data-l="Quer dizer">A especial <b>adapta</b> a regra a um setor sem a contrariar; a excecional <b>contraria</b> a regra geral para certos casos</td></tr>
+<tr><td data-l="Critério"><b>Sentido próprio</b></td><td data-l="Tipos">Autónomas e não autónomas</td><td data-l="Quer dizer">As não autónomas dependem de outra: interpretativas, remissivas (art. 939.º CC), ficções e presunções</td></tr>
+<tr><td data-l="Critério"><b>Território</b></td><td data-l="Tipos">Universais, regionais, locais</td><td data-l="Quer dizer">Todo o país, uma região autónoma, um município</td></tr>
+<tr><td data-l="Critério"><b>Sanção</b></td><td data-l="Tipos"><i>Plus quam perfectae</i>, <i>perfectae</i>, <i>minus quam perfectae</i>, <i>imperfectae</i></td><td data-l="Quer dizer">Invalidade e pena; só invalidade; outra consequência; sem sanção</td></tr>
+</tbody></table></div>
+<div class="note"><span class="lbl">Porque é que especial ou excecional importa tanto?</span>As normas <b>excecionais</b> não admitem analogia (art. 11.º CC) e a lei geral não revoga a lei <b>especial</b> (art. 7.º, n.º 3 CC). Classificar mal muda a resposta do caso.</div>
+<p><b>Ficção</b>: a lei manda tratar como igual algo que sabe ser diferente. <b>Presunção</b>: a lei dá um facto como provado a partir de outro (o art. 68.º, n.º 2 CC presume que duas pessoas morreram ao mesmo tempo, em caso de dúvida). A presunção relativa admite prova em contrário; a absoluta não.</p>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>Previsão + estatuição</li><li>Estatuição ≠ sanção</li><li>Geral: quem. Abstrata: que situações</li><li>Excecional: sem analogia</li></ul></div>
+<div class="mbox"><h4>Artigos</h4><p style="margin:0;line-height:2.1"><span class="art">7.º/3 CC</span> <span class="art">11.º CC</span> <span class="art">483.º CC</span></p></div>
+<div class="mbox"><h4>Liga-se a</h4><ul><li><a href="#p6">Interpretação: o passo 1 é ler a norma</a></li><li><a href="#p6-limites">Limites da analogia</a></li></ul></div>
+<button class="done-btn" data-done="p7" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<!-- ===================== PARTE C ===================== -->
+<p class="part">C. Como se leem e aplicam as regras</p>
+
+<style>
+.plist{margin:16px 0;padding:0;list-style:none}
+.plist li{display:grid;grid-template-columns:8px minmax(0,1fr);gap:16px;padding:10px 0;max-width:none!important}
+.plist li::before{content:"";background:var(--line)}
+.plist li.hot::before{background:var(--red)}
+.plist b{font:700 18px Literata,serif}
+.latin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.latin div{border-top:3px solid var(--red);padding-top:8px;font-size:15px}
+.latin i{display:block;font:italic 700 19px Literata,serif;margin-bottom:2px}
+.tabs{display:flex;flex-wrap:wrap;margin:18px 0;border-bottom:3px solid var(--ink)}
+.tabs a{flex:1 1 120px;text-decoration:none;color:var(--ink);padding:10px 12px;border:1px solid var(--line);border-bottom:0;margin-right:-1px;background:var(--panel);font-size:14px;line-height:1.35}
+.tabs a:hover{background:var(--hlsoft)}
+.tabs a b{display:block;font:700 18px Literata,serif;color:var(--red)}
+.art8{margin:16px 0;border:2px solid var(--ink)}
+.art8 div{display:grid;grid-template-columns:70px minmax(0,1fr);border-bottom:1px solid var(--line)}
+.art8 div:last-child{border-bottom:0}
+.art8 b{background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 16px Literata,serif}
+.art8 span{padding:10px 14px;font-size:15px}
+@media(max-width:600px){.latin{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pt" id="p3">
+<div class="body">
+<div class="head"><span class="num">3</span><h2>Princípios e regras gerais do Direito privado</h2></div>
+<p class="tag">Ponto 3 da matriz. As ideias de fundo do Direito privado e a "caixa de ferramentas" dos arts. 1.º a 13.º do Código Civil. O método detalhado está no <a href="#p6">ponto 6</a>.</p>
+<p class="core">Os princípios são as grandes orientações do sistema. As regras gerais do Código Civil dizem como se aplicam todas as outras normas: que fontes há, como se interpreta e o que fazer quando a lei se cala.</p>
+
+<h3>Princípio e regra</h3>
+<p>Uma <b>regra</b> é concreta e aplica-se ou não: <i>"o prazo é de 30 dias"</i>. Um <b>princípio</b> é uma orientação ampla que pesa mais ou menos conforme o caso: <i>"deve agir-se de boa-fé"</i>. Os princípios orientam a interpretação e ajudam a integrar lacunas (a <a href="#p6-lacunas">analogia iuris</a>).</p>
+
+<h3>Os grandes princípios do Direito privado</h3>
+<ul class="plist">
+ <li><div><b>Personalidade.</b> Toda a pessoa tem personalidade jurídica desde o nascimento completo e com vida (art. 66.º CC) e direitos de personalidade protegidos (art. 70.º CC).</div></li>
+ <li><div><b>Autonomia privada.</b> As pessoas regulam a vida por acordo. Inclui a liberdade contratual: se, com quem e como contratar, dentro da lei (art. 405.º CC).</div></li>
+ <li class="hot"><div><b><button class="t" data-k="boafe">Boa-fé</button>.</b> Lealdade e honestidade nas negociações (art. 227.º CC) e no cumprimento (art. 762.º, n.º 2 CC).</div></li>
+ <li class="hot"><div><b>Proibição do <button class="t" data-k="abuso">abuso do direito</button>.</b> Ter um direito não autoriza a exercê-lo de forma manifestamente excessiva (art. 334.º CC). Não é preciso intenção de prejudicar.</div></li>
+ <li><div><b>Responsabilidade civil.</b> Quem causa ilicitamente danos a outro indemniza (art. 483.º CC).</div></li>
+ <li><div><b>Propriedade e igualdade.</b> Propriedade privada (art. 62.º CRP, art. 1305.º CC) e igualdade (art. 13.º CRP).</div></li>
+</ul>
+<h4>As três figuras de abuso do direito com nome latino</h4>
+<div class="latin">
+ <div><i>Venire contra factum proprium</i>Contradizer o próprio comportamento anterior em que o outro confiou.</div>
+ <div><i>Tu quoque</i>Quem violou uma norma não pode aproveitar-se dessa violação.</div>
+ <div><i>Supressio</i>Um direito não exercido durante muito tempo, criando confiança no outro, já não pode ser exercido de surpresa.</div>
+</div>
+
+<h3>A caixa de ferramentas: arts. 1.º a 13.º do Código Civil</h3>
+<p>No início do Código Civil há regras que servem para <b>todo</b> o Direito. Toca num separador para ires ao ponto.</p>
+<nav class="tabs" aria-label="Artigos 1.º a 13.º">
+ <a href="#p5"><b>1.º–4.º</b>Fontes</a>
+ <a href="#p9"><b>5.º–6.º</b>Vigência; ignorância da lei</a>
+ <a href="#p10"><b>7.º</b>Cessação</a>
+ <a href="#p3-art8"><b>8.º</b>Dever de julgar</a>
+ <a href="#p6"><b>9.º</b>Interpretação</a>
+ <a href="#p6-lacunas"><b>10.º–11.º</b>Lacunas; exceções</a>
+ <a href="#p6-fonte"><b>12.º–13.º</b>Tempo; leis interpretativas</a>
+</nav>
+<h4 id="p3-art8">O art. 8.º, número a número</h4>
+<div class="art8">
+ <div><b>n.º 1</b><span>O tribunal não pode recusar-se a decidir por a lei ser omissa ou obscura, nem por ter dúvidas sobre os factos. É por isto que existe a <a href="#p6-lacunas">integração de lacunas</a>.</span></div>
+ <div><b>n.º 2</b><span>O juiz tem de obedecer à lei mesmo que a ache injusta ou imoral.</span></div>
+ <div><b>n.º 3</b><span>Casos que mereçam tratamento análogo devem ser decididos da mesma forma.</span></div>
+</div>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>Regra: concreta. Princípio: orientação</li><li>Autonomia privada, boa-fé, abuso do direito, responsabilidade</li><li>Arts. 1.º a 13.º CC valem para todo o Direito</li></ul></div>
+<div class="mbox"><h4>Artigos</h4><p style="margin:0;line-height:2.1"><span class="art">8.º CC</span> <span class="art">227.º CC</span> <span class="art">334.º CC</span> <span class="art">405.º CC</span></p></div>
+<button class="done-btn" data-done="p3" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<style>
+.stepper{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:22px 0 10px;position:relative}
+.stepper::before{content:"";position:absolute;top:17px;left:10%;right:10%;height:3px;background:var(--ink)}
+.stepper div{position:relative;text-align:center;padding:0 6px;font-size:14px;line-height:1.35}
+.stepper b{display:grid;place-items:center;width:38px;height:38px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:3px solid var(--ink);font:700 17px Literata,serif;position:relative}
+.stepper div:nth-child(3) b{background:var(--blue);border-color:var(--blue);color:#fff}
+.stepper div:nth-child(4) b{background:var(--red);border-color:var(--red);color:#fff}
+.stepper strong{display:block;font:700 16px Literata,serif}
+.bars{margin:18px 0;border-top:2px solid var(--ink)}
+.bars .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
+.bars h4{margin:0;font:700 18px Literata,serif}
+.bars .vis{display:flex;flex-direction:column;gap:4px;margin-bottom:6px}
+.bars .vis span{display:block;height:12px}
+.bars .lt{background:var(--ink)}.bars .sp{background:var(--blue)}
+.bars p{margin:0;font-size:15px}
+.bars p.k{color:var(--soft);font-size:14px;margin-top:2px}
+.bkey{display:flex;gap:18px;font-size:14px;margin-top:8px}
+.bkey span::before{content:"";display:inline-block;width:22px;height:10px;margin-right:6px;vertical-align:middle}
+.bkey .a::before{background:var(--ink)}.bkey .b::before{background:var(--blue)}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0;border:2px solid var(--ink)}
+.who div{padding:10px 12px;font-size:14px;line-height:1.4;border-right:1px solid var(--line)}
+.who div:last-child{border-right:0}
+.who b{display:block;font:700 17px Literata,serif}
+.who div:first-child{background:var(--ink);color:var(--bg)}
+.rings{position:relative;margin:18px 0;padding:14px;background:var(--redtint);border:2px solid var(--red)}
+.rings .r2{padding:14px;background:var(--bluetint);border:2px solid var(--blue);margin-top:8px}
+.rings .r3{padding:14px;background:var(--hlsoft);border:2px solid var(--hl);margin-top:8px}
+.rings b{font:700 17px Literata,serif;display:block}
+.rings span{font-size:14px}
+.ladder{margin:16px 0;list-style:none;padding:0!important;counter-reset:l}
+.ladder li{counter-increment:l;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:12px 0;border-left:3px solid var(--red);margin-left:20px;padding-left:0;position:relative;max-width:none!important}
+.ladder li::before{content:counter(l);width:40px;height:40px;margin-left:-22px;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px Literata,serif}
+.ladder li:last-child{border-left-color:transparent}
+.ladder b{font:700 18px Literata,serif}
+
+.nogo{margin:16px 0;border-top:2px solid var(--red)}
+.nogo div{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.nogo div::before{content:"✕";color:var(--red);font:700 20px/1.2 Inter,sans-serif}
+@media(max-width:700px){.stepper{grid-template-columns:minmax(0,1fr);gap:10px}.stepper::before{top:6px;bottom:6px;left:18px;right:auto;width:3px;height:auto}.stepper div{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;text-align:left;padding:0}.stepper b{margin:0}.bars .row{grid-template-columns:minmax(0,1fr);gap:4px}.who{grid-template-columns:repeat(2,minmax(0,1fr))}.who div{border-bottom:1px solid var(--line)}}
+</style>
+<section class="pt" id="p6">
+<div class="body">
+<div class="head"><span class="num">6</span><h2>Interpretação e integração de lacunas</h2></div>
+<p class="tag">Ponto 6 da matriz. É o que mais pesa nos testes. Precisa do <a href="#p7">ponto 7</a> (estrutura da norma).</p>
+<p class="core">Interpretar é descobrir o que a norma quer dizer. Integrar é resolver um caso que nenhuma norma prevê. Primeiro interpreta-se sempre; só se a norma não abranger o caso é que há lacuna.</p>
+
+<h3>O método em 5 passos (art. 9.º CC)</h3>
+<div class="stepper">
+ <div><b>1</b><span><strong>Norma</strong>Separa previsão e estatuição</span></div>
+ <div><b>2</b><span><strong>Letra</strong>Sentido das palavras; os factos encaixam?</span></div>
+ <div><b>3</b><span><strong>Espírito</strong>Teleológico, sistemático, histórico</span></div>
+ <div><b>4</b><span><strong>Confronto</strong>Letra e espírito coincidem?</span></div>
+ <div><b>5</b><span><strong>Conclusão</strong>O caso cabe na norma?</span></div>
+</div>
+<p>No passo 3: o elemento <b>teleológico</b> pergunta para que serve a norma (a sua <i>ratio</i>), e tem de ser concreto: não "proteger o comprador", mas "proteger o comprador do engano doloso". O <b>sistemático</b> olha para outras normas do sistema sobre o mesmo conceito. O <b>histórico</b> olha para o preâmbulo e as leis anteriores, só se o caso der dados.</p>
+<div class="note"><span class="lbl">Os três números do art. 9.º</span><b>N.º 1:</b> reconstitui-se o pensamento legislativo, atendendo à unidade do sistema, às circunstâncias em que a lei foi feita e às do tempo em que se aplica. <b>N.º 2:</b> o sentido tem de ter na letra <b>um mínimo de correspondência verbal</b>, ainda que mal expresso: é o limite da interpretação. <b>N.º 3:</b> presume-se que o legislador escolheu as soluções mais acertadas e soube exprimir-se.</div>
+<div class="note trap"><span class="lbl">Não inventes factos</span>Usa só o que o enunciado diz. Se falta um dado decisivo, responde em forma condicional ("se… então…").</div>
+
+<h3 id="p6-resultados">Resultados: compara o tamanho da letra com o do espírito</h3>
+<div class="bkey"><span class="a">o que a letra diz</span><span class="b">o que o legislador queria (espírito)</span></div>
+<div class="bars">
+ <div class="row"><h4>Declarativa</h4><div><div class="vis"><span class="lt" style="width:70%"></span><span class="sp" style="width:70%"></span></div><p>Letra e espírito <b>coincidem</b>. Lata se fica com o sentido mais amplo da palavra; restrita se com o mais estreito.</p><p class="k">"Introduzir-se na habitação" = só a entrada física, não um telefonema (declarativa restrita).</p></div></div>
+ <div class="row"><h4>Extensiva</h4><div><div class="vis"><span class="lt" style="width:50%"></span><span class="sp" style="width:85%"></span></div><p>O espírito vai <b>além</b> da letra: o legislador disse menos do que queria.</p><p class="k">Pune-se o vendedor que "simula" uma qualidade; abrange quem esconde um defeito.</p></div></div>
+ <div class="row"><h4>Restritiva</h4><div><div class="vis"><span class="lt" style="width:85%"></span><span class="sp" style="width:50%"></span></div><p>A letra vai <b>além</b> do espírito: o legislador disse mais do que queria.</p><p class="k">"Frutos" no art. 1448.º CC só abrange os naturais, porque fala em "colheita".</p></div></div>
+ <div class="row"><h4>Enunciativa</h4><div><p>Tira-se da norma uma regra <b>implícita</b>, por argumentos lógicos.</p><p class="k">Quem pode o mais pode o menos; quem proíbe o menos proíbe o mais.</p></div></div>
+ <div class="row"><h4>Ab-rogante</h4><div><div class="vis"><span class="lt" style="width:70%;background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 14px)"></span></div><p>A norma não tem sentido possível, ou há <b>duas normas contraditórias no mesmo diploma</b>, com a mesma data: anulam-se.</p><p class="k">"Os militares devem entrar fardados" (art. 12.º) e "podem entrar em traje civil" (art. 20.º).</p></div></div>
+ <div class="row"><h4>Corretiva</h4><div><p><b>Não é admitida.</b> O intérprete não pode afastar a lei por a achar injusta (art. 8.º, n.º 2 CC).</p></div></div>
+</div>
+
+<h4 id="p6-fonte">Quanto a quem interpreta, da mais forte para a mais fraca</h4>
+<div class="who">
+ <div><b>Autêntica</b>O legislador, por ato de valor igual ou superior. Vincula todos (art. 13.º CC).</div>
+ <div><b>Judicial</b>Os tribunais. Vincula as partes do processo.</div>
+ <div><b>Oficial</b>A Administração. Só vincula os serviços subordinados.</div>
+ <div><b>Doutrinal</b>Os juristas. Não vincula; tem autoridade científica.</div>
+</div>
+<div class="note ex"><span class="lbl">Correntes de interpretação</span><b>Subjetivista:</b> a vontade do legislador real. <b>Objetivista:</b> o sentido objetivo da lei. <b>Historicista:</b> a lei como no momento em que foi feita. <b>Atualista:</b> a lei à luz de hoje. O art. 9.º acolhe uma posição <b>objetivista e atualista moderada</b>: um legislador razoável (n.º 3), o "tempo em que é aplicada" (n.º 1), sempre limitado pela letra (n.º 2).</div>
+
+<h3 id="p6-lacunas">Lacunas e integração</h3>
+<p>Uma <button class="t" data-k="lacuna">lacuna</button> é um <b>vazio</b>: a situação devia ser regulada pelo Direito e não está prevista nem na letra nem no espírito de nenhuma norma. Não há lacuna quando o Direito simplesmente não quer regular o assunto (os cumprimentos entre vizinhos). Pensa em três zonas, umas dentro das outras:</p>
+<div class="rings" aria-label="Três zonas">
+ <b style="color:var(--red)">Fora de tudo: lacuna</b><span>Passa-se à integração (art. 10.º).</span>
+ <div class="r2"><b style="color:var(--blue)">Fora da letra, dentro do espírito</b><span>Interpretação extensiva ou restritiva. Há autores que exigem o mínimo da letra (art. 9.º, n.º 2); para eles, isto já é lacuna.</span>
+  <div class="r3"><b>Dentro da letra</b><span>Interpretação declarativa.</span></div>
+ </div>
+</div>
+<p>Existem lacunas porque a sociedade muda mais depressa do que a lei, ou porque o legislador escolheu não regular. Têm de ser resolvidas porque o tribunal não pode recusar-se a decidir (art. 8.º, n.º 1 CC).</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Tipo</th><th>Quer dizer</th><th>Exemplo</th></tr></thead>
+<tbody>
+<tr><td data-l="Tipo"><b>De previsão</b> / de estatuição</td><td data-l="Quer dizer">Falta prever a situação / prevê-se mas falta a consequência</td><td data-l="Exemplo">—</td></tr>
+<tr><td data-l="Tipo"><b>Patente</b></td><td data-l="Quer dizer">Evidente: não há nada para interpretar</td><td data-l="Exemplo">O contrato de troca não tem regime próprio</td></tr>
+<tr><td data-l="Tipo"><b>Oculta</b></td><td data-l="Quer dizer">Parece haver norma, mas depois de uma interpretação restritiva o caso fica de fora</td><td data-l="Exemplo">A mãe solteira com apoio do pai, numa norma para "mães solteiras" desamparadas</td></tr>
+<tr><td data-l="Tipo"><b>De colisão</b></td><td data-l="Quer dizer">Nasce de uma interpretação ab-rogante</td><td data-l="Exemplo">O regulamento militar</td></tr>
+</tbody></table></div>
+<h4>Como se integra (art. 10.º CC), degrau a degrau</h4>
+<ol class="ladder">
+ <li><div><b>Analogia legis</b> (n.ºs 1 e 2). Aplica-se a norma de um caso análogo. Há analogia quando no caso omisso procedem <b>as mesmas razões justificativas</b> do caso previsto: não basta os factos parecerem-se, tem de valer a mesma <i>ratio</i>.</div></li>
+ <li><div><b>Analogia iuris.</b> Se não houver norma análoga, procura-se um princípio geral do sistema.</div></li>
+ <li><div><b>A norma que o intérprete criaria</b> (n.º 3), se tivesse de legislar dentro do espírito do sistema. Escreve-se entre aspas, geral e abstrata, sem nomes do caso.</div></li>
+</ol>
+<h4 id="p6-limites">Onde a analogia é proibida</h4>
+<div class="nogo">
+ <div><span><b>Normas excecionais.</b> Admitem interpretação extensiva, mas não analogia (art. 11.º CC).</span></div>
+ <div><span><b>Normas penais incriminadoras.</b> Não se cria um crime por analogia (art. 29.º CRP).</span></div>
+ <div><span><b>Enumerações taxativas.</b> A lista é fechada: os impedimentos ao casamento (art. 1602.º CC).</span></div>
+</div>
+<div class="pull"><div>Interpretação extensiva<span>O caso <b>já está</b> no espírito da norma; só a letra ficou curta.</span></div><i>≠</i><div>Analogia<span>O caso <b>não está</b> na norma, mas aplica-se-lhe por valerem as mesmas razões. O art. 939.º CC manda aplicar a compra e venda à troca.</span></div></div>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>5 passos: norma, letra, espírito, confronto, conclusão</li><li>Limite: mínimo de correspondência verbal (9.º/2)</li><li>Lacuna: analogia legis, analogia iuris, norma criada</li><li>Sem analogia: excecionais, penais, taxativas</li></ul></div>
+<div class="mbox"><h4>Artigos</h4><p style="margin:0;line-height:2.1"><span class="art">8.º CC</span> <span class="art">9.º CC</span> <span class="art">10.º CC</span> <span class="art">11.º CC</span> <span class="art">13.º CC</span> <span class="art">29.º CRP</span></p></div>
+<div class="mbox"><h4>Pratica</h4><ul><li><a href="#caso">Esquema para um caso prático</a></li><li><a href="#perguntas">Perguntas de desenvolvimento</a></li></ul></div>
+<button class="done-btn" data-done="p6" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<!-- ===================== PARTE D ===================== -->
+<p class="part">D. A vida de uma lei</p>
+
+<style>
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin:18px 0}
+.flow>span{flex:1 1 140px;border:2px solid var(--ink);padding:10px 14px;font-size:15px;line-height:1.35;background:var(--bg)}
+.flow>span b{display:block;font:700 18px Literata,serif}
+.flow>i{align-self:center;font-style:normal;color:var(--red);font-weight:700;font-size:15px}
+.vices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0;border:2px solid var(--ink)}
+.vices>div{padding:0 0 12px;border-right:1px solid var(--line);font-size:15px}
+.vices>div:last-child{border-right:0}
+.vices h4{margin:0 0 8px;padding:10px 14px;font:700 19px Literata,serif;color:#fff}
+.vices>div:nth-child(1) h4{background:var(--red)}
+.vices>div:nth-child(2) h4{background:#b8860b}
+.vices>div:nth-child(3) h4{background:var(--blue)}
+.vices p{margin:0 14px 6px}
+.vices .q{font:600 13px Inter,sans-serif;color:var(--soft)}
+@media(max-width:700px){.vices{grid-template-columns:minmax(0,1fr)}.vices>div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="pt" id="p8">
+<div class="body">
+<div class="head"><span class="num">8</span><h2>Existência, validade e eficácia da lei</h2></div>
+<p class="tag">Ponto 8 da matriz. Três perguntas diferentes sobre a mesma lei.</p>
+<p class="core">Uma lei pode não existir, existir mas ser inválida, ou ser válida mas ainda não produzir efeitos. São três patamares e cada vício tem a sua consequência.</p>
+<div class="flow"><span><b>Existe?</b>tem os elementos essenciais</span><i>→</i><span><b>É válida?</b>respeita as normas superiores</span><i>→</i><span><b>É eficaz?</b>já produz efeitos</span></div>
+
+<h3>Como nasce uma lei</h3>
+<ol class="steps" style="counter-reset:s;list-style:none;padding:0">
+<li style="display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line);max-width:none"><b class="serif">Aprovação</b><span>Pela Assembleia da República (leis) ou pelo Conselho de Ministros (decretos-leis), com a maioria exigida.</span></li>
+<li style="display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line);max-width:none"><b class="serif">Promulgação</b><span>Pelo Presidente da República (art. 134.º, al. b) CRP). Em vez de promulgar, pode <b>vetar</b> (art. 136.º): o veto a um decreto da Assembleia pode ser ultrapassado por nova votação; o veto a um decreto do Governo é <b>absoluto</b>.</span></li>
+<li style="display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line);max-width:none"><b class="serif">Referenda</b><span>Assinatura do Governo (art. 140.º CRP).</span></li>
+<li style="display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none"><b class="serif">Publicação</b><span>No Diário da República (art. 119.º CRP). Depois, a entrada em vigor (<a href="#p9">ponto 9</a>).</span></li>
+</ol>
+
+<h3>O que acontece quando falta alguma coisa</h3>
+<div class="vices">
+ <div><h4><button class="t" data-k="inexistencia" style="color:#fff">Inexistência</button></h4><p class="q">Não existe</p><p>Falta de <b>promulgação</b> ou assinatura (art. 137.º CRP), ou de <b>referenda</b> (art. 140.º, n.º 2 CRP).</p><p>Mesmo publicada, não existe.</p></div>
+ <div><h4><button class="t" data-k="invalidade" style="color:#fff">Invalidade</button></h4><p class="q">Existe, mas não vale</p><p>Contraria a <b>Constituição</b> (inconstitucionalidade, arts. 3.º, n.º 3 e 277.º CRP) ou, sendo regulamento, a <b>lei</b> (ilegalidade).</p></div>
+ <div><h4><button class="t" data-k="ineficacia" style="color:#fff">Ineficácia</button></h4><p class="q">Vale, mas sem efeitos</p><p>Falta de <b>publicação</b> (art. 119.º, n.º 2 CRP).</p><p>Pode ser válida; só não produz efeitos.</p></div>
+</div>
+<p><b>A inconstitucionalidade pode ser</b> <b style="color:var(--red)">orgânica</b> (o órgão não tinha competência: o Governo cria um crime sem autorização da Assembleia, art. 165.º, n.º 1, al. c) CRP), <b style="color:var(--red)">formal</b> (não se seguiu o procedimento ou a forma) ou <b style="color:var(--red)">material</b> (o conteúdo viola a Constituição: trata pessoas de forma desigual sem razão, art. 13.º CRP).</p>
+<div class="note ex"><span class="lbl">Exemplos de teste</span>Um decreto do Governo é vetado mas, por engano, é publicado: <b>inexistente</b>. O Governo cria uma pena de prisão por decreto-lei sem autorização: <b>inválido</b> (inconstitucionalidade orgânica). O Governo cria uma <b>coima</b> por decreto-lei: em regra <b>válido</b>, porque só o regime <b>geral</b> das contraordenações é reservado à Assembleia (al. d)).</div>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>Sem promulgação ou referenda: inexistente</li><li>Contra a CRP: inválida</li><li>Sem publicação: ineficaz</li></ul></div>
+<div class="mbox"><h4>Artigos</h4><p style="margin:0;line-height:2.1"><span class="art">119.º CRP</span> <span class="art">134.º CRP</span> <span class="art">136.º CRP</span> <span class="art">137.º CRP</span> <span class="art">140.º CRP</span> <span class="art">165.º CRP</span></p></div>
+<div class="mbox"><h4>Liga-se a</h4><ul><li><a href="#p5">Hierarquia das fontes</a></li></ul></div>
+<button class="done-btn" data-done="p8" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<style>
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:18px 0 6px;max-width:560px}
+.cal div{aspect-ratio:1/1;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;padding:6px;font-size:12px;line-height:1.2}
+.cal div b{font:700 clamp(16px,2.4vw,22px) Literata,serif}
+.cal .pub{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cal .vac{background:var(--hlsoft);border-color:var(--hl)}
+.cal .vig{background:var(--red);color:#fff;border-color:var(--red)}
+.calkey{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;margin-bottom:10px}
+.calkey span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px}
+.calkey .a::before{background:var(--ink)}.calkey .b::before{background:var(--hl)}.calkey .c::before{background:var(--red)}
+.rules3{counter-reset:r;margin:16px 0;padding:0;list-style:none}
+.rules3 li{counter-increment:r;padding:10px 0 10px 52px;position:relative;border-bottom:1px solid var(--line);max-width:none!important}
+.rules3 li::before{content:counter(r);position:absolute;left:0;top:6px;font:700 32px/1 Literata,serif;color:var(--red)}
+</style>
+<section class="pt" id="p9">
+<div class="body">
+<div class="head"><span class="num">9</span><h2>Publicidade e início da vigência</h2></div>
+<p class="tag">Ponto 9 da matriz. Leva a Lei n.º 74/98 (lei formulário) para o teste.</p>
+<p class="core">Uma lei só obriga depois de publicada no Diário da República, e normalmente só alguns dias depois. Esse intervalo chama-se vacatio legis.</p>
+
+<h3>Porque é que a lei tem de ser publicada</h3>
+<p>Porque ninguém pode cumprir uma regra que não conhece. A publicação torna a lei <b>conhecível</b> por todos e, a partir daí, a ignorância não serve de desculpa: <b>a ignorância ou má interpretação da lei não justifica o seu incumprimento</b> (art. 6.º CC). Não se exige que cada pessoa a conheça de facto, só que a possa conhecer.</p>
+
+<h3>Quando entra em vigor: três regras</h3>
+<ol class="rules3">
+ <li>Só obriga <b>depois de publicada</b> (art. 5.º, n.º 1 CC; art. 119.º CRP).</li>
+ <li>Entra em vigor no dia que <b>ela própria fixar</b>, mas <b>nunca no próprio dia da publicação</b> (art. 2.º, n.º 1 da Lei 74/98).</li>
+ <li>Se não fixar data, entra em vigor no <b>5.º dia após a publicação</b>, contado a partir do dia seguinte (art. 2.º, n.º 2 da Lei 74/98).</li>
+</ol>
+<h4>A conta, no calendário</h4>
+<div class="calkey"><span class="a">publicação</span><span class="b">vacatio legis</span><span class="c">entra em vigor</span></div>
+<div class="cal" aria-label="Lei publicada a 31 de julho entra em vigor a 5 de agosto">
+ <div class="pub"><b>31</b>jul.</div><div class="vac"><b>1</b>1.º dia</div><div class="vac"><b>2</b>2.º dia</div><div class="vac"><b>3</b>3.º dia</div><div class="vac"><b>4</b>4.º dia</div><div class="vig"><b>5</b>5.º dia</div><div><b>6</b>ago.</div>
+</div>
+<p>Publicada a 31 de julho, sem data fixada: entra em vigor a <b>5 de agosto</b>. A <button class="t" data-k="vacatio">vacatio legis</button> dá tempo às pessoas e aos serviços para conhecerem a lei; leis complexas, como um código novo, costumam fixar uma vacatio de meses.</p>
+
+<h3>Retificação ou alteração?</h3>
+<div class="split">
+ <div><h4>Retificação</h4><p class="sub">Só lapsos, até 60 dias</p><p style="margin:0">Corrige gralhas, erros de cálculo ou divergências com o texto aprovado, por declaração publicada até 60 dias depois (art. 5.º da Lei 74/98).</p></div>
+ <div><h4 style="color:var(--red)">Alteração</h4><p class="sub">Muda o conteúdo</p><p style="margin:0">Se muda o conteúdo, já não é retificação, mesmo que se chame assim: é uma nova lei que <a href="#p10">revoga parcialmente</a> a anterior.</p></div>
+</div>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>Publicação: condição de eficácia</li><li>Nunca vigora no dia da publicação</li><li>Sem data: 5.º dia após</li><li>Ignorância não desculpa (6.º CC)</li><li>Retificação: só lapsos, até 60 dias</li></ul></div>
+<div class="mbox"><h4>Artigos</h4><p style="margin:0;line-height:2.1"><span class="art">5.º CC</span> <span class="art">6.º CC</span> <span class="art">119.º CRP</span> <span class="art">2.º Lei 74/98</span> <span class="art">5.º Lei 74/98</span></p></div>
+<button class="done-btn" data-done="p9" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<style>
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0}
+.chain .law{padding:10px 16px;border:2px solid var(--ink);font:700 18px Literata,serif;text-align:center;line-height:1.2}
+.chain .law small{display:block;font:400 13px Inter,sans-serif;color:var(--soft)}
+.chain .law.dead{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:3px;color:var(--soft);border-color:var(--line)}
+.chain .law.void{border-style:dashed;border-color:var(--red);color:var(--red)}
+.chain i{font-style:normal;color:var(--red);font-size:13px;font-weight:600;text-align:center;line-height:1.2}
+.mods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:16px 0;border-top:2px solid var(--ink)}
+.mods div{padding:12px 16px 12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.mods div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+.mods b{display:block;font:700 19px Literata,serif}
+.mods i{display:block;color:var(--soft);font-style:normal;font-size:14px;margin-top:4px}
+@media(max-width:600px){.mods{grid-template-columns:minmax(0,1fr)}.mods div:nth-child(even){padding-left:0;border-left:0}}
+</style>
+<section class="pt" id="p10">
+<div class="body">
+<div class="head"><span class="num">10</span><h2>Cessação ou termo da vigência</h2></div>
+<p class="tag">Ponto 10 da matriz. Quase tudo está no art. 7.º do Código Civil.</p>
+<p class="core">Uma lei deixa de vigorar por caducidade (acaba sozinha) ou por revogação (outra lei acaba com ela). Revogada uma lei revogatória, a lei antiga não volta.</p>
+<div class="pull"><div>Caducidade<span>A lei acaba <b>por si mesma</b> (art. 7.º, n.º 1): era <b>temporária</b> ("rendas para 2027" caduca no fim de 2027) ou <b>desapareceu a realidade</b> que regulava.</span></div><i>≠</i><div>Revogação<span>Uma <b>lei nova</b> de valor igual ou superior faz cessar a anterior. Uma portaria não revoga um decreto-lei.</span></div></div>
+
+<h3>As modalidades de revogação</h3>
+<div class="mods">
+ <div><b>Expressa</b>A lei nova <b>declara</b> que revoga a anterior.<i>"É revogado o Decreto-Lei n.º X."</i></div>
+ <div><b>Tácita</b>A lei nova é <b>incompatível</b> com a anterior.<i>A antiga diz "10 dias", a nova "20 dias". "Fica revogada toda a legislação em contrário" funciona como tácita.</i></div>
+ <div><b>Global (ou de sistema)</b>A lei nova regula <b>toda a matéria</b> da anterior.<i>Um código novo que substitui todo o regime antigo.</i></div>
+ <div><b>Total ou parcial</b>Cai a lei inteira (<b>ab-rogação</b>) ou só uma parte (<b>derrogação</b>).<i>Revoga-se só o art. 5.º de uma lei.</i></div>
+</div>
+<div class="note"><span class="lbl">Lei geral e lei especial (art. 7.º, n.º 3)</span>Uma lei geral nova <b>não revoga</b> uma lei especial anterior, salvo se essa for a intenção inequívoca do legislador. A especial foi feita a pensar num caso particular, e uma regra genérica não a deve apagar por acidente.</div>
+
+<h3>A repristinação: a lei antiga volta?</h3>
+<div class="chain" aria-label="Lei A revogada por B, B revogada por C: A não volta">
+ <span class="law dead">Lei A<small>2008</small></span><i>revogada<br>por</i><span class="law dead">Lei B<small>março 2010</small></span><i>revogada<br>por</i><span class="law">Lei C<small>junho 2010</small></span><i>resultado</i><span class="law void">nenhum regime<small>a Lei A não volta</small></span>
+</div>
+<p><b>Não volta.</b> A revogação da lei revogatória não faz renascer a lei que esta revogara (art. 7.º, n.º 4 CC). A Lei A só voltaria se a Lei C o dissesse expressamente ("é reposto o regime da Lei A").</p>
+<div class="note trap"><span class="lbl">Exceção importante</span>Quando o Tribunal Constitucional declara uma norma inconstitucional com força obrigatória geral, as normas que ela tinha revogado <b>voltam a vigorar</b> (art. 282.º, n.º 1 CRP). É uma repristinação imposta pela própria Constituição.</div>
+
+<h3>Dois casos de fronteira</h3>
+<p><b>O desuso.</b> Uma lei que ninguém aplica há muito tempo. A posição dominante é que o desuso <b>não</b> faz cessar a vigência, porque o art. 7.º só prevê caducidade e revogação. Há professores que o admitem (o regulamento de 1943 que obrigava os homens a usar camisola na praia). Apresenta as duas posições e segue o teu docente.</p>
+<p><b>A contradição dentro da mesma lei.</b> Se duas normas contraditórias estão <b>no mesmo diploma</b>, com a mesma data, nenhuma revoga a outra: há <a href="#p6-resultados">interpretação ab-rogante</a>. Se estão em <b>leis sucessivas</b>, a posterior revoga tacitamente a anterior.</p>
+</div>
+<aside class="margin"><div class="mcard">
+<div class="mbox"><h4>Em resumo</h4><ul><li>Caducidade: acaba sozinha</li><li>Revogação: expressa, tácita, global; total ou parcial</li><li>Geral não revoga especial (7.º/3)</li><li>Sem repristinação (7.º/4), salvo art. 282.º CRP</li></ul></div>
+<div class="mbox"><h4>Artigos</h4><p style="margin:0;line-height:2.1"><span class="art">7.º CC</span> <span class="art">282.º CRP</span></p></div>
+<button class="done-btn" data-done="p10" aria-pressed="false">Marcar como estudado</button>
+</div></aside>
+</section>
+
+<!-- ===================== FERRAMENTAS ===================== -->
+<style>
+.toolsec{padding:34px 0 48px;border-bottom:1px solid var(--line)}
+.toolsec h2{font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 6px}
+.toolsec .lead{color:var(--soft);margin:0 0 18px;max-width:70ch}
+.search{width:100%;max-width:520px;font:16px Inter,sans-serif;padding:12px 14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);min-height:44px}
+.search:focus{outline:none;border-color:var(--blue)}
+.gl{columns:3 280px;column-gap:28px;margin-top:18px}
+.gl article{break-inside:avoid;padding:10px 0;border-top:1px solid var(--line)}
+.gl h3{font-size:18px;margin:0 0 2px}
+.gl p{margin:0 0 4px;font-size:15px}
+.gl a{font-size:14px}
+details.dq{border-top:1px solid var(--line);padding:12px 0}
+details.dq:last-of-type{border-bottom:1px solid var(--line)}
+details.dq summary{cursor:pointer;font:600 19px/1.4 Literata,serif;min-height:32px;list-style:none;display:grid;grid-template-columns:32px minmax(0,1fr)}
+details.dq summary::-webkit-details-marker{display:none}
+details.dq summary::before{content:"+";font:700 22px Inter,sans-serif;color:var(--red)}
+details.dq[open] summary::before{content:"−"}
+details.dq ul{margin:10px 0 0 32px}
+.dtree{margin:18px 0;border-left:3px solid var(--ink);padding-left:0}
+.dtree>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;padding:12px 0 12px 18px;border-bottom:1px solid var(--line);position:relative;font-size:15px}
+.dtree>div::before{content:"";position:absolute;left:-9px;top:18px;width:15px;height:15px;background:var(--bg);border:3px solid var(--ink);border-radius:50%}
+.dtree .qq{font:600 17px/1.4 Literata,serif}
+.dtree a{text-decoration:none;color:inherit;display:block;border-left:4px solid var(--red);padding-left:12px}
+.dtree a b{display:block;color:var(--red)}
+.srl{position:absolute;left:-9999px}
+@media(max-width:600px){.dtree>div{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+
+<p class="part" id="ferramentas">Ferramentas de estudo</p>
+
+<section class="toolsec" id="caso">
+<h2>Como resolver um caso prático</h2>
+<p class="lead">Antes de tudo, descobre de que matéria é o caso. O caso pode não ser de interpretação. Responde às perguntas pela ordem:</p>
+<div class="dtree">
+ <div><span class="qq">Há uma norma transcrita e uma situação para encaixar nela?</span><a href="#p6"><b>Interpretação</b>Art. 9.º CC, os 5 passos</a></div>
+ <div><span class="qq">A situação não cabe em nenhuma norma, nem pelo espírito?</span><a href="#p6-lacunas"><b>Lacuna e integração</b>Arts. 8.º, 10.º e 11.º CC</a></div>
+ <div><span class="qq">Aparecem datas, "entrou em vigor", "revoga"?</span><a href="#p10"><b>Vigência e revogação</b>Arts. 5.º e 7.º CC, Lei 74/98</a></div>
+ <div><span class="qq">Aparecem Governo, Assembleia, decreto, veto, portaria?</span><a href="#p8"><b>Fontes e validade</b>Arts. 112.º, 137.º e 165.º CRP</a></div>
+</div>
+<p>Depois: <b>cita a norma</b> e separa previsão e estatuição; <b>aplica o método</b> passo a passo, sempre com artigos; usa <b>só os factos do enunciado</b>; e <b>conclui</b> com uma frase que responde à pergunta.</p>
+<div class="codex" style="border-left-color:var(--ink)">
+ <div class="ah" style="color:var(--ink)">Exemplo resolvido em miniatura</div>
+ <p style="margin:0 0 8px">Um Decreto-Lei diz: <i>"O vendedor que simular dolosamente ao comprador a qualidade inexistente de uma coisa responde pelos danos."</i> António esconde um defeito da impressora que vende a Carlos.</p>
+ <p style="margin:0"><b>Letra:</b> "simular" é fingir; esconder não é fingir, logo pela letra não cabe. <b>Espírito:</b> a norma protege o comprador do engano doloso, e o art. 253.º CC considera dolo também a dissimulação. <b>Confronto:</b> o espírito vai além da letra. <b>Conclusão:</b> interpretação extensiva ou, para quem exige correspondência na letra, lacuna integrada por analogia. Pelas duas vias Carlos é indemnizado; o que conta é justificar a via escolhida.</p>
+</div>
+</section>
+
+<section class="toolsec" id="perguntas">
+<h2>Perguntas de desenvolvimento</h2>
+<p class="lead">Tenta escrever a resposta antes de abrir o esquema.</p>
+<details class="dq"><summary>Distinga interpretação extensiva de analogia.</summary><ul><li>Ambas alargam a aplicação de uma norma, mas por razões diferentes.</li><li>Extensiva: o caso está no <b>espírito</b> da norma; a letra ficou curta (art. 9.º). É interpretação.</li><li>Analogia: o caso <b>não</b> está na norma; há lacuna e aplica-se a norma de um caso análogo por valerem as mesmas razões (art. 10.º, n.ºs 1 e 2). É integração.</li><li>Consequência prática: as normas excecionais admitem a primeira e não a segunda (art. 11.º); as normas penais incriminadoras não admitem analogia (art. 29.º CRP).</li></ul></details>
+<details class="dq"><summary>Distinga normas especiais de normas excecionais e indique as diferenças de regime.</summary><ul><li>Especiais: adaptam o regime geral a um setor, sem contrariar os seus princípios.</li><li>Excecionais: contrariam a regra geral para certos casos.</li><li>Regime: as excecionais não admitem analogia mas admitem interpretação extensiva (art. 11.º CC). A lei geral não revoga a lei especial, salvo intenção inequívoca (art. 7.º, n.º 3 CC).</li></ul></details>
+<details class="dq"><summary>Explique as formas de cessação da vigência da lei.</summary><ul><li>Caducidade: lei temporária ou desaparecimento da realidade regulada (art. 7.º, n.º 1).</li><li>Revogação: expressa, tácita ou global; total (ab-rogação) ou parcial (derrogação) (art. 7.º, n.º 2).</li><li>A lei geral não revoga a especial (n.º 3). Sem repristinação (n.º 4), salvo art. 282.º, n.º 1 CRP.</li><li>Desuso e costume contra legem: em regra não fazem cessar a vigência; posição discutida.</li></ul></details>
+<details class="dq"><summary>Distinga existência, validade e eficácia da lei.</summary><ul><li>Existência: elementos essenciais. Sem promulgação ou referenda, a lei é inexistente (arts. 137.º e 140.º, n.º 2 CRP).</li><li>Validade: conformidade com as normas superiores. Inconstitucionalidade orgânica, formal ou material; ilegalidade dos regulamentos.</li><li>Eficácia: produção de efeitos. Sem publicação, é ineficaz (art. 119.º, n.º 2 CRP); depois, vacatio legis (Lei 74/98).</li></ul></details>
+<details class="dq"><summary>Explique os critérios de distinção entre Direito público e Direito privado.</summary><ul><li>Interesse: público ou particular. Crítica: os dois ramos protegem os dois tipos de interesse.</li><li>Qualidade dos sujeitos: há ou não entidade pública. Crítica: o Estado às vezes age como particular.</li><li>Posição dos sujeitos: autoridade (<i>ius imperii</i>) ou igualdade. É o mais aceite.</li><li>Conclusão: nenhum basta sozinho; a doutrina combina-os.</li></ul></details>
+<details class="dq"><summary>Distinga Direito e moral.</summary><ul><li>São ordens normativas distintas que se influenciam mutuamente.</li><li>Cinco critérios: teleológico, do objeto, da imperatividade, da autonomia e do mínimo ético.</li><li>Cada um tem uma crítica: o Direito valoriza intenções (dolo, culpa), há obrigações naturais (art. 402.º CC), há normas moralmente neutras (trânsito).</li><li>Conclusão: nenhum critério separa por completo; o traço mais claro é a coercibilidade do Direito.</li></ul></details>
+</section>
+
+<section class="toolsec" id="artigos">
+<h2>Artigos-chave</h2>
+<p class="lead">Os artigos que deves saber encontrar no Código Civil, na Constituição e na Lei 74/98. Toca no ponto para ires à explicação.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Artigo</th><th>O que diz</th><th>Ponto</th></tr></thead>
+<tbody id="artTable"></tbody></table></div>
+</section>
+
+<section class="toolsec" id="glossario" style="border-bottom:0">
+<h2>Glossário</h2>
+<p class="lead">Escreve para filtrar. Cada termo leva à secção onde é explicado.</p>
+<label for="glSearch" class="srl">Procurar termo</label>
+<input id="glSearch" class="search" type="search" placeholder="Procurar, por exemplo: lacuna, costume, vacatio" autocomplete="off">
+<div class="gl" id="glList"></div>
+</section>
+
+<p style="color:var(--soft);font-size:14px;margin:30px 0 0;max-width:80ch">Feito a partir das aulas e materiais de Direito da Universidade Europeia (2026/27). A tua cadeira pode usar nomes ou esquemas ligeiramente diferentes: onde o teu docente disser outra coisa, segue o teu docente. Confirma sempre o texto dos artigos no teu Código.</p>
+</main>
+
+<style>
+.pop{position:fixed;z-index:50;max-width:min(360px,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:2px solid var(--ink);padding:14px 16px 12px;box-shadow:6px 6px 0 var(--hl);display:none}
+.pop.show{display:block}
+.pop h3{font-size:18px;margin:0 0 4px;padding-right:28px}
+.pop p{margin:0 0 8px;font-size:15px;line-height:1.5}
+.pop .x{position:absolute;top:6px;right:6px;width:36px;height:36px;border:0;background:transparent;color:var(--ink);font-size:22px;cursor:pointer}
+.pop a{font-size:14px}
+@media print{.sec-nav,.done-btn,.tools,.prog,.pop{display:none!important}section.pt{grid-template-columns:minmax(0,1fr)}.mcard{position:static}}
+</style>
+<div class="pop" id="pop" role="dialog" aria-live="polite"><button class="x" id="popX" aria-label="Fechar">×</button><h3 id="popT"></h3><p id="popD"></p><a id="popA" href="#">Ir para a explicação</a></div>
+
+<script>
+{
+const G={
+ordemnormativa:["Ordem normativa","Conjunto de regras que dizem como as pessoas devem agir (dever-ser). Inclui o trato social, a religião, a moral e o Direito.","p1"],
+seguranca:["Segurança jurídica","Confiança de que as regras são estáveis, conhecidas e previsíveis, para que cada um possa planear a vida.","p4"],
+coercibilidade:["Coercibilidade","Possibilidade de impor o cumprimento da norma pela força legítima do Estado. Não confundir com coação, que é o uso efetivo da força.","p4"],
+costume:["Costume","Prática reiterada (corpus) acompanhada da convicção de que é juridicamente obrigatória (animus). A sua força como fonte em Portugal é discutida.","p5"],
+usos:["Usos","Práticas repetidas sem convicção de obrigatoriedade. Só valem quando a lei o determine e não contrariem a boa-fé (art. 3.º CC).","p5"],
+leimaterial:["Lei em sentido material","Qualquer ato com normas gerais e abstratas, seja qual for o órgão que o cria.","p5"],
+leiformal:["Lei em sentido formal","Ato com a forma de lei, aprovado pela Assembleia da República segundo o procedimento próprio.","p5"],
+generalidade:["Generalidade","A norma dirige-se a uma categoria indeterminada de pessoas, não a alguém identificado.","p7"],
+abstracao:["Abstração","A norma aplica-se a um número indeterminado de situações, não a um caso único.","p7"],
+geral:["Norma geral","Estabelece o regime-regra para uma categoria de situações.","p7"],
+especial:["Norma especial","Adapta o regime geral a um setor ou grupo, sem contrariar os seus princípios. Uma lei geral posterior não a revoga (art. 7.º, n.º 3 CC).","p7"],
+excecional:["Norma excecional","Contraria a regra geral para certos casos. Admite interpretação extensiva mas não analogia (art. 11.º CC).","p7"],
+boafe:["Boa-fé","Dever de agir com lealdade e honestidade (boa-fé objetiva) ou estado de quem desconhece estar a lesar alguém (boa-fé subjetiva). Arts. 227.º e 762.º, n.º 2 CC.","p3"],
+abuso:["Abuso do direito","Exercício de um direito que excede manifestamente os limites da boa-fé, dos bons costumes ou do seu fim social ou económico (art. 334.º CC). Não exige intenção de prejudicar.","p3"],
+lacuna:["Lacuna","Situação que devia ser regulada pelo Direito e não está prevista nem na letra nem no espírito de nenhuma norma. Integra-se pelo art. 10.º CC.","p6-lacunas"],
+inexistencia:["Inexistência","O ato não existe juridicamente por lhe faltar um elemento essencial, como a promulgação ou a referenda (arts. 137.º e 140.º CRP).","p8"],
+invalidade:["Invalidade","O ato existe mas viola uma norma superior: inconstitucionalidade (contra a CRP) ou ilegalidade (regulamento contra a lei).","p8"],
+ineficacia:["Ineficácia","O ato existe e pode ser válido, mas ainda não produz efeitos, por exemplo por não ter sido publicado (art. 119.º, n.º 2 CRP).","p8"],
+vacatio:["Vacatio legis","Período entre a publicação da lei e a sua entrada em vigor. Na falta de data, a lei entra em vigor no 5.º dia após a publicação (Lei 74/98).","p9"]
+};
+const EXTRA=[
+["Analogia legis","Aplicar a um caso omisso a norma de um caso análogo, quando procedem as mesmas razões justificativas (art. 10.º, n.ºs 1 e 2 CC).","p6-lacunas"],
+["Analogia iuris","Resolver um caso omisso a partir de um princípio geral do sistema, quando não há norma análoga.","p6-lacunas"],
+["Interpretação extensiva","O espírito da norma vai além da letra: o legislador disse menos do que queria.","p6-resultados"],
+["Interpretação restritiva","A letra vai além do espírito: o legislador disse mais do que queria.","p6-resultados"],
+["Interpretação declarativa","Letra e espírito coincidem. Lata se se fica com o sentido mais amplo das palavras; restrita se com o mais estreito.","p6-resultados"],
+["Interpretação ab-rogante","A norma não tem sentido possível ou há normas contraditórias no mesmo diploma; as normas anulam-se.","p6-resultados"],
+["Interpretação enunciativa","Retirar da norma uma regra implícita por argumentos lógicos (a maiori ad minus, a minori ad maius, a contrario).","p6-resultados"],
+["Interpretação autêntica","Feita pelo próprio legislador por um ato de valor igual ou superior; integra-se na lei interpretada (art. 13.º CC).","p6-fonte"],
+["Previsão","A parte da norma que descreve a situação de facto.","p7"],
+["Estatuição","A parte da norma que fixa a consequência jurídica. Não é necessariamente uma sanção.","p7"],
+["Norma supletiva","Aplica-se quando as partes nada estipularam, e pode ser afastada por elas.","p7"],
+["Norma imperativa","Aplica-se independentemente da vontade das partes, que não a podem afastar.","p7"],
+["Revogação","Cessação da vigência de uma lei por efeito de outra lei de valor igual ou superior: expressa, tácita ou global.","p10"],
+["Caducidade","Cessação da vigência sem nova lei: termo de uma lei temporária ou desaparecimento da realidade regulada.","p10"],
+["Repristinação","Regresso à vigência de uma lei revogada. Não acontece pela simples revogação da lei revogatória (art. 7.º, n.º 4 CC).","p10"],
+["Ab-rogação e derrogação","Revogação total (ab-rogação) e revogação parcial (derrogação) de uma lei.","p10"],
+["Promulgação","Ato do Presidente da República que confirma o diploma; sem ela, o ato é inexistente (art. 137.º CRP).","p8"],
+["Direito objetivo e subjetivo","Objetivo: o conjunto das normas. Subjetivo: o poder que a norma dá a uma pessoa de exigir algo.","p1"],
+["Ius imperii","Poder de autoridade com que o Estado atua no Direito público.","p2"],
+["Equidade","Decisão segundo a justiça do caso concreto, admitida só nos casos do art. 4.º CC.","p5"]
+];
+const ART=[
+["Art. 1.º CC","Fontes imediatas: leis e normas corporativas","p5"],["Art. 3.º CC","Usos, só quando a lei o determine","p5"],["Art. 4.º CC","Equidade, só nos casos previstos","p5"],["Art. 5.º CC","A lei só obriga depois de publicada","p9"],["Art. 6.º CC","A ignorância da lei não desculpa","p9"],["Art. 7.º CC","Cessação da vigência; n.º 3 geral e especial; n.º 4 sem repristinação","p10"],["Art. 8.º CC","Obrigação de julgar e dever de obediência à lei","p3-art8"],["Art. 9.º CC","Interpretação da lei","p6"],["Art. 10.º CC","Integração de lacunas","p6-lacunas"],["Art. 11.º CC","Normas excecionais: sem analogia","p6-limites"],["Art. 13.º CC","Leis interpretativas","p6-fonte"],["Art. 334.º CC","Abuso do direito","p3"],["Art. 483.º CC","Responsabilidade civil (exemplo de norma)","p7"],["Art. 2.º CRP","Estado de Direito democrático","p4"],["Art. 3.º, n.º 3 CRP","Validade das leis depende da Constituição","p8"],["Art. 8.º CRP","Direito Internacional e da UE","p5"],["Art. 29.º CRP","Legalidade penal: sem crime sem lei anterior","p2"],["Art. 112.º CRP","Atos normativos e hierarquia; n.º 5 regulamento não interpreta lei","p5"],["Art. 119.º CRP","Publicação; sem ela, ineficácia","p8"],["Art. 136.º CRP","Veto do Presidente da República","p8"],["Art. 137.º CRP","Falta de promulgação: inexistência","p8"],["Art. 140.º CRP","Referenda; falta: inexistência","p8"],["Arts. 164.º e 165.º CRP","Reserva absoluta e relativa da Assembleia","p5"],["Art. 282.º CRP","Efeitos da declaração de inconstitucionalidade; repristinação","p10"],["Art. 2.º Lei 74/98","Entrada em vigor: nunca no dia da publicação; na falta, 5.º dia","p9"],["Art. 5.º Lei 74/98","Retificações: só lapsos, até 60 dias","p9"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const lab=id=>{const m=id.match(/^p(\d+)/);return m?"Ponto "+m[1]:id};
+
+document.getElementById("artTable").innerHTML=ART.map(a=>`<tr><td data-l="Artigo" style="white-space:nowrap"><b>${esc(a[0])}</b></td><td data-l="O que diz">${esc(a[1])}</td><td data-l="Ponto"><a href="#${a[2]}">${lab(a[2])}</a></td></tr>`).join("");
+
+const fold=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const all=Object.values(G).concat(EXTRA).sort((a,b)=>a[0].localeCompare(b[0],"pt"));
+const gl=document.getElementById("glList");
+const renderGl=q=>{q=fold(q||"");const f=all.filter(t=>fold(t[0]+" "+t[1]).includes(q));gl.innerHTML=f.length?f.map(t=>`<article><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><a href="#${t[2]}">Ver no ${lab(t[2])}</a></article>`).join(""):`<p style="color:var(--soft)">Nenhum termo encontrado.</p>`};
+renderGl("");
+document.getElementById("glSearch").addEventListener("input",e=>renderGl(e.target.value));
+
+const pop=document.getElementById("pop"),pT=document.getElementById("popT"),pD=document.getElementById("popD"),pA=document.getElementById("popA");
+let lastBtn=null;
+document.addEventListener("click",e=>{const t=e.target.closest(".t");if(t){const g=G[t.dataset.k];if(!g)return;pT.textContent=g[0];pD.textContent=g[1];pA.href="#"+g[2];pA.textContent="Ir para a explicação ("+lab(g[2])+")";pop.classList.add("show");const r=t.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight;let x=Math.min(Math.max(12,r.left),innerWidth-w-12),y=r.bottom+8;if(y+h>innerHeight-12)y=Math.max(12,r.top-h-8);pop.style.left=x+"px";pop.style.top=y+"px";lastBtn=t;e.stopPropagation();return}if(!e.target.closest("#pop"))pop.classList.remove("show")});
+document.getElementById("popX").addEventListener("click",()=>{pop.classList.remove("show");lastBtn&&lastBtn.focus()});
+pA.addEventListener("click",()=>pop.classList.remove("show"));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")pop.classList.remove("show")});
+addEventListener("scroll",()=>pop.classList.remove("show"),{passive:true});
+
+const KEY="ied-estudado-v1";let st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){st={}}
+const ids=["p1","p2","p3","p4","p5","p6","p7","p8","p9","p10"];
+const paint=()=>{let n=0;ids.forEach(id=>{const on=!!st[id];if(on)n++;const b=document.querySelector(`[data-done="${id}"]`);if(b){b.setAttribute("aria-pressed",on);b.textContent=on?"Estudado ✓":"Marcar como estudado"}const s=document.querySelector(`.stop[data-s="${id}"]`);if(s)s.classList.toggle("done",on)});document.getElementById("progTxt").textContent=`${n} de 10 pontos marcados como estudados`;document.getElementById("progBar").style.width=(n*10)+"%"};
+document.querySelectorAll("[data-done]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.done;st[id]=!st[id];try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}paint()}));
+paint();
+
+const navLinks=[...document.querySelectorAll("#secNav a")];
+const secs=navLinks.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+const io=new IntersectionObserver(en=>{en.forEach(x=>{if(x.isIntersecting){navLinks.forEach(a=>{const on=a.getAttribute("href")==="#"+x.target.id;a.classList.toggle("on",on);if(on&&innerWidth>900){const p=a.parentElement;p.scrollTo({left:a.offsetLeft-p.clientWidth/2+a.clientWidth/2,behavior:"smooth"})}})}})},{rootMargin:"-30% 0px -60% 0px"});
+secs.forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
